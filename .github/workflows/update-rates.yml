@@ -1,0 +1,40 @@
+name: Update PoE2 Rates (Every 30m)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-poe2-rates
+  cancel-in-progress: false
+
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest poe.ninja PoE2 rates
+        run: node scripts/fetch-rates.mjs
+
+      - name: Commit and push updated rates.json
+        run: |
+          if git diff --quiet rates.json && [ -f rates.json ] && git ls-files --error-unmatch rates.json >/dev/null 2>&1; then
+            echo "No changes to rates.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rates.json
+          git commit -m "chore(rates): update PoE2 rates ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+          git push
