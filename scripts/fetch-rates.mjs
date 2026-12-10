@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Fetches live Path of Exile 2 currency & crafting material rates from poe.ninja
- * and writes them in Exalted Orb units to rates.json.
+ * Fetches live Path of Exile 2 currency, crafting material rates, and
+ * surging / high-volume trending items from poe.ninja and writes them
+ * to rates.json (30-minute auto-sync feed).
  *
  * Automatically selects the active non-hardcore Challenge League if available,
  * otherwise falls back to Standard.
@@ -15,20 +16,39 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const OUTPUT_FILE = path.join(ROOT_DIR, 'rates.json');
 
 const HEADERS = {
-  'User-Agent': 'poe2-rates-feed/1.0 (+https://github.com/mno4555/poe2-rates-feed)',
+  'User-Agent': 'poe2-rates-feed/1.1 (+https://github.com/mno4555/poe2-rates-feed)',
   Accept: 'application/json'
 };
 
-const CATEGORIES = ['Currency', 'Ritual', 'Essences', 'SoulCores', 'Runes', 'Abyss'];
+const CATEGORIES = [
+  'Currency',
+  'Ritual',
+  'Essences',
+  'SoulCores',
+  'Runes',
+  'Abyss',
+  'Delirium',
+  'Fragments',
+  'Breach',
+  'Expedition'
+];
 
 const FALLBACK_RATES = {
   transmute: 0.01,
+  greater_transmute: 1.5,
+  perfect_transmute: 18,
   augment: 0.01,
+  greater_augment: 1.5,
+  perfect_augment: 18,
   regal: 2.7,
+  greater_regal: 22,
+  perfect_regal: 185,
   exalt: 1,
   greater_exalt: 64,
   perfect_exalt: 718.4,
   chaos: 208.8,
+  greater_chaos: 520,
+  perfect_chaos: 1950,
   annul: 158.4,
   divine: 832.3,
   vaal: 7.1,
@@ -109,11 +129,69 @@ function buildPriceMap(overview, fallbackExPerPrimary) {
   return { map, exPerPrimary };
 }
 
+function buildTrendingSummary(overviews, exPerPrimary) {
+  const all = [];
+  for (const cat of CATEGORIES) {
+    const ov = overviews[cat];
+    if (!ov || !Array.isArray(ov.lines) || !Array.isArray(ov.items)) continue;
+    const itemMap = new Map(ov.items.map((it) => [it.id, it]));
+    const catExPerPrimary = computeExaltPerPrimary(ov) || exPerPrimary;
+    const divPerPrimary = ov.core?.primary === 'divine' ? 1 : (1 / (ov.core?.rates?.divine || exPerPrimary || 1));
+
+    for (const ln of ov.lines) {
+      const it = itemMap.get(ln.id);
+      if (!it || !Number.isFinite(ln.primaryValue) || ln.primaryValue <= 0) continue;
+      const volDiv = Number(ln.volumePrimaryValue || 0) * divPerPrimary;
+      if (!Number.isFinite(volDiv) || volDiv < 1) continue;
+
+      const priceDiv = Number(ln.primaryValue) * divPerPrimary;
+      const priceEx = Number(ln.primaryValue) * catExPerPrimary;
+      const changePct = Number(ln.sparkline?.totalChange ?? 0);
+      const sparkline = Array.isArray(ln.sparkline?.data)
+        ? ln.sparkline.data.map((v) => Math.round(Number(v || 0) * 10) / 10)
+        : [];
+
+      all.push({
+        id: ln.id,
+        name: it.name,
+        category: cat,
+        detailsId: it.detailsId || ln.id,
+        image: it.image || '',
+        priceDiv: Math.round(priceDiv * 1000) / 1000,
+        priceEx: Math.round(priceEx * 10) / 10,
+        volumeDiv: Math.round(volDiv * 10) / 10,
+        changePct: Math.round(changePct * 10) / 10,
+        sparkline
+      });
+    }
+  }
+
+  const surging = all
+    .filter((x) => x.changePct > 0 && x.volumeDiv >= 2)
+    .sort((a, b) => b.changePct - a.changePct)
+    .slice(0, 25);
+
+  const hotVolume = [...all]
+    .sort((a, b) => b.volumeDiv - a.volumeDiv)
+    .slice(0, 25);
+
+  const dropping = all
+    .filter((x) => x.changePct < 0 && x.volumeDiv >= 2)
+    .sort((a, b) => a.changePct - b.changePct)
+    .slice(0, 15);
+
+  return {
+    totalTracked: all.length,
+    surging,
+    hotVolume,
+    dropping
+  };
+}
+
 async function selectActiveLeague() {
   const state = await fetchJson('https://poe.ninja/poe2/api/data/index-state');
   const leagues = Array.isArray(state?.economyLeagues) ? state.economyLeagues : [];
 
-  // Prefer the active non-hardcore, non-private Challenge League (e.g., PoE2 1.0 league)
   const challenge = leagues.find(
     (l) => l && !l.hardcore && !l.isPrivate && l.name && l.name.toLowerCase() !== 'standard'
   );
@@ -180,7 +258,6 @@ async function main() {
     return rounded !== null ? rounded : prevRates[key];
   };
 
-  // Aggregate representative crafting material baskets
   const qualityMat = average([cur.get('scrap'), cur.get('whetstone')]);
 
   const basicRuneCandidates = ['iron-rune', 'storm-rune', 'body-rune', 'desert-rune', 'glacial-rune']
@@ -221,12 +298,20 @@ async function main() {
 
   const rates = {
     transmute: pick(cur.get('transmute'), 'transmute'),
+    greater_transmute: pick(cur.get('greater-orb-of-transmutation'), 'greater_transmute'),
+    perfect_transmute: pick(cur.get('perfect-orb-of-transmutation'), 'perfect_transmute'),
     augment: pick(cur.get('aug'), 'augment'),
+    greater_augment: pick(cur.get('greater-orb-of-augmentation'), 'greater_augment'),
+    perfect_augment: pick(cur.get('perfect-orb-of-augmentation'), 'perfect_augment'),
     regal: pick(cur.get('regal'), 'regal'),
+    greater_regal: pick(cur.get('greater-regal-orb'), 'greater_regal'),
+    perfect_regal: pick(cur.get('perfect-regal-orb'), 'perfect_regal'),
     exalt: 1,
     greater_exalt: pick(cur.get('greater-exalted-orb'), 'greater_exalt'),
     perfect_exalt: pick(cur.get('perfect-exalted-orb'), 'perfect_exalt'),
     chaos: pick(cur.get('chaos'), 'chaos'),
+    greater_chaos: pick(cur.get('greater-chaos-orb'), 'greater_chaos'),
+    perfect_chaos: pick(cur.get('perfect-chaos-orb'), 'perfect_chaos'),
     annul: pick(cur.get('annul'), 'annul'),
     divine: divineEx,
     vaal: pick(cur.get('vaal'), 'vaal'),
@@ -252,6 +337,8 @@ async function main() {
     omen_greater_annul: pick(rit.get('omen-of-greater-annulment'), 'omen_greater_annul')
   };
 
+  const trending = buildTrendingSummary(overviews, exPerPrimary);
+
   const payload = {
     schemaVersion: 1,
     source: 'poe.ninja',
@@ -261,11 +348,12 @@ async function main() {
     updatedAt: new Date().toISOString(),
     intervalMinutes: 30,
     divineEx: rates.divine,
-    rates
+    rates,
+    trending
   };
 
   await fs.writeFile(OUTPUT_FILE, JSON.stringify(payload, null, 2) + '\n', 'utf8');
-  console.log(`Updated rates.json for ${league.name} (1 Div = ${rates.divine} Ex)`);
+  console.log(`Updated rates.json for ${league.name} (1 Div = ${rates.divine} Ex, tracked=${trending.totalTracked})`);
 }
 
 main().catch((err) => {
