@@ -4,110 +4,130 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-14T17:26:22.435Z",
+  "updatedAt": "2026-12-14T18:54:31.737Z",
   "intervalMinutes": 30,
-  "divineEx": 149.1,
+  "divineEx": 151,
   "rates": {
     "transmute": 0.09,
-    "greater_transmute": 1.27,
-    "perfect_transmute": 9.02,
+    "greater_transmute": 1.19,
+    "perfect_transmute": 8.94,
     "augment": 0.1,
-    "greater_augment": 0.4,
-    "perfect_augment": 17.6,
-    "regal": 0.41,
-    "greater_regal": 1.75,
-    "perfect_regal": 13.3,
+    "greater_augment": 0.39,
+    "perfect_augment": 17.4,
+    "regal": 0.43,
+    "greater_regal": 1.72,
+    "perfect_regal": 13.5,
     "exalt": 1,
-    "greater_exalt": 13,
-    "perfect_exalt": 117.3,
-    "chaos": 6.22,
-    "greater_chaos": 15.8,
-    "perfect_chaos": 82,
-    "annul": 21.1,
-    "divine": 149.1,
-    "vaal": 0.92,
-    "artificer": 1.34,
-    "quality_mat": 1.51,
-    "rune_basic": 10.1,
-    "soul_core": 5.72,
-    "essence": 2.55,
-    "perfect_essence": 2,
-    "desecration": 16.6,
-    "fracture": 338.5,
-    "runeforge": 14.9,
-    "omen_sinistral_exalt": 7.14,
-    "omen_dextral_exalt": 11.7,
-    "omen_greater_exalt": 7.9,
-    "omen_sinistral_crystallisation": 27.5,
-    "omen_dextral_crystallisation": 56.9,
-    "omen_sinistral_erasure": 335.5,
-    "omen_dextral_erasure": 210.2,
-    "omen_whittling": 351.9,
-    "omen_sinistral_annul": 256.5,
-    "omen_dextral_annul": 320.6,
+    "greater_exalt": 13.3,
+    "perfect_exalt": 121.7,
+    "chaos": 6.2,
+    "greater_chaos": 15.7,
+    "perfect_chaos": 84,
+    "annul": 21.6,
+    "divine": 151,
+    "vaal": 0.94,
+    "artificer": 1.29,
+    "quality_mat": 1.52,
+    "rune_basic": 10.2,
+    "soul_core": 5.25,
+    "essence": 2.54,
+    "perfect_essence": 2.11,
+    "desecration": 16.5,
+    "fracture": 336.7,
+    "runeforge": 15.1,
+    "omen_sinistral_exalt": 7.13,
+    "omen_dextral_exalt": 11.8,
+    "omen_greater_exalt": 8.16,
+    "omen_sinistral_crystallisation": 28.3,
+    "omen_dextral_crystallisation": 57.8,
+    "omen_sinistral_erasure": 332.2,
+    "omen_dextral_erasure": 199.3,
+    "omen_whittling": 345.8,
+    "omen_sinistral_annul": 253.7,
+    "omen_dextral_annul": 317.1,
     "omen_greater_annul": 240
   },
   "trending": {
-    "totalTracked": 313,
+    "totalTracked": 316,
     "surging": [
-      {
-        "id": "soul-core-of-puhuarte",
-        "name": "Soul Core of Puhuarte",
-        "category": "SoulCores",
-        "detailsId": "soul-core-of-puhuarte",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorefire.webp",
-        "priceDiv": 0.387,
-        "priceEx": 57.7,
-        "volumeDiv": 46.5,
-        "changePct": 1344,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          154.2,
-          1344
-        ]
-      },
       {
         "id": "soul-core-of-tacati",
         "name": "Soul Core of Tacati",
         "category": "SoulCores",
         "detailsId": "soul-core-of-tacati",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorechaos.webp",
-        "priceDiv": 0.162,
-        "priceEx": 24.2,
-        "volumeDiv": 159.3,
-        "changePct": 1108,
+        "priceDiv": 0.164,
+        "priceEx": 24.7,
+        "volumeDiv": 165.5,
+        "changePct": 2369,
         "sparkline": [
           0,
           0,
           0,
           0,
-          0,
-          239.4,
-          1108
+          110.4,
+          605.2,
+          2369
         ]
       },
       {
-        "id": "weathered-crisis-fragment",
-        "name": "Weathered Crisis Fragment",
-        "category": "Fragments",
-        "detailsId": "weathered-crisis-fragment",
-        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey3.webp",
-        "priceDiv": 2.81,
-        "priceEx": 419,
-        "volumeDiv": 676.1,
-        "changePct": 864,
+        "id": "soul-core-of-puhuarte",
+        "name": "Soul Core of Puhuarte",
+        "category": "SoulCores",
+        "detailsId": "soul-core-of-puhuarte",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorefire.webp",
+        "priceDiv": 0.395,
+        "priceEx": 59.6,
+        "volumeDiv": 47.5,
+        "changePct": 1336,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          348.1,
-          864
+          144,
+          1336
+        ]
+      },
+      {
+        "id": "scrap",
+        "name": "Armourer's Scrap",
+        "category": "Currency",
+        "detailsId": "armourers-scrap",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyarmourquality.webp",
+        "priceDiv": 0.014,
+        "priceEx": 2,
+        "volumeDiv": 865.9,
+        "changePct": 1069,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          74.4,
+          608.8,
+          1069
+        ]
+      },
+      {
+        "id": "ancient-crisis-fragment",
+        "name": "Ancient Crisis Fragment",
+        "category": "Fragments",
+        "detailsId": "ancient-crisis-fragment",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey1.webp",
+        "priceDiv": 1.69,
+        "priceEx": 255.2,
+        "volumeDiv": 450.3,
+        "changePct": 867,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          504.7,
+          867
         ]
       },
       {
@@ -116,18 +136,58 @@
         "category": "Currency",
         "detailsId": "kamasas-orb-of-sacrifice",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/incursioncorruptionorb3.webp",
-        "priceDiv": 0.142,
-        "priceEx": 21.1,
-        "volumeDiv": 3.3,
-        "changePct": 551.9,
+        "priceDiv": 0.168,
+        "priceEx": 25.4,
+        "volumeDiv": 4.1,
+        "changePct": 603.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          531.8,
-          551.9
+          463.1,
+          603.8
+        ]
+      },
+      {
+        "id": "weathered-crisis-fragment",
+        "name": "Weathered Crisis Fragment",
+        "category": "Fragments",
+        "detailsId": "weathered-crisis-fragment",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey3.webp",
+        "priceDiv": 2.83,
+        "priceEx": 427.3,
+        "volumeDiv": 735.7,
+        "changePct": 573.1,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          222,
+          573.1
+        ]
+      },
+      {
+        "id": "iron-rune",
+        "name": "Iron Rune",
+        "category": "Runes",
+        "detailsId": "iron-rune",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/enhancerune.webp",
+        "priceDiv": 0.068,
+        "priceEx": 10.2,
+        "volumeDiv": 25.7,
+        "changePct": 520.8,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          174.8,
+          411.3,
+          520.8
         ]
       },
       {
@@ -136,58 +196,18 @@
         "category": "SoulCores",
         "detailsId": "soul-core-of-quipolatl",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorespeed.webp",
-        "priceDiv": 0.26,
-        "priceEx": 38.8,
-        "volumeDiv": 37.9,
-        "changePct": 518.3,
+        "priceDiv": 0.252,
+        "priceEx": 38,
+        "volumeDiv": 37.7,
+        "changePct": 488.4,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          162.3,
-          518.3
-        ]
-      },
-      {
-        "id": "soul-core-of-citaqualotl",
-        "name": "Soul Core of Citaqualotl",
-        "category": "SoulCores",
-        "detailsId": "soul-core-of-citaqualotl",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcoreelementalresist.webp",
-        "priceDiv": 0.082,
-        "priceEx": 12.2,
-        "volumeDiv": 57.5,
-        "changePct": 503.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          134.7,
-          503.3
-        ]
-      },
-      {
-        "id": "core-destabiliser",
-        "name": "Core Destabiliser",
-        "category": "Currency",
-        "detailsId": "core-destabiliser",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/incursioncoredestabliser.webp",
-        "priceDiv": 0.135,
-        "priceEx": 20.2,
-        "volumeDiv": 19.7,
-        "changePct": 499.5,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          86.1,
-          499.5
+          172.7,
+          488.4
         ]
       },
       {
@@ -196,10 +216,10 @@
         "category": "Fragments",
         "detailsId": "the-arbiters-reliquary-key",
         "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeypinnacle.webp",
-        "priceDiv": 5.83,
-        "priceEx": 869.3,
-        "volumeDiv": 17.5,
-        "changePct": 483.3,
+        "priceDiv": 5.87,
+        "priceEx": 886.4,
+        "volumeDiv": 22.5,
+        "changePct": 487,
         "sparkline": [
           0,
           0,
@@ -207,7 +227,27 @@
           0,
           0,
           0,
-          483.3
+          487
+        ]
+      },
+      {
+        "id": "core-destabiliser",
+        "name": "Core Destabiliser",
+        "category": "Currency",
+        "detailsId": "core-destabiliser",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/incursioncoredestabliser.webp",
+        "priceDiv": 0.132,
+        "priceEx": 19.9,
+        "volumeDiv": 20,
+        "changePct": 486.4,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          103,
+          486.4
         ]
       },
       {
@@ -216,98 +256,38 @@
         "category": "SoulCores",
         "detailsId": "tzamotos-soul-core-of-ferocity",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/newsoulcorerage.webp",
-        "priceDiv": 1.01,
-        "priceEx": 150.6,
-        "volumeDiv": 34.9,
-        "changePct": 481.6,
+        "priceDiv": 1.03,
+        "priceEx": 155.5,
+        "volumeDiv": 39,
+        "changePct": 468.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          164.1,
-          481.6
+          164.6,
+          468.2
         ]
       },
       {
-        "id": "jiquanis-soul-core-of-quaking",
-        "name": "Jiquani's Soul Core of Quaking",
+        "id": "soul-core-of-citaqualotl",
+        "name": "Soul Core of Citaqualotl",
         "category": "SoulCores",
-        "detailsId": "jiquanis-soul-core-of-quaking",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/raresoulcoreslams.webp",
-        "priceDiv": 0.236,
-        "priceEx": 35.2,
-        "volumeDiv": 4.8,
-        "changePct": 473.7,
+        "detailsId": "soul-core-of-citaqualotl",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcoreelementalresist.webp",
+        "priceDiv": 0.078,
+        "priceEx": 11.8,
+        "volumeDiv": 58.1,
+        "changePct": 466.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          295.2,
-          473.7
-        ]
-      },
-      {
-        "id": "liquid-envy",
-        "name": "Liquid Envy",
-        "category": "Delirium",
-        "detailsId": "liquid-envy",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/distilledenvy.webp",
-        "priceDiv": 0.05,
-        "priceEx": 7.4,
-        "volumeDiv": 46.4,
-        "changePct": 451,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          205.6,
-          451
-        ]
-      },
-      {
-        "id": "kurgals-gaze",
-        "name": "Kurgal's Gaze",
-        "category": "Abyss",
-        "detailsId": "kurgals-gaze",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/kurgalsgaze.webp",
-        "priceDiv": 5.5,
-        "priceEx": 820.1,
-        "volumeDiv": 14.7,
-        "changePct": 450,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          326.7,
-          450
-        ]
-      },
-      {
-        "id": "rune-of-renown",
-        "name": "Rune of Renown",
-        "category": "Runes",
-        "detailsId": "rune-of-renown",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune5.webp",
-        "priceDiv": 0.121,
-        "priceEx": 18,
-        "volumeDiv": 25.7,
-        "changePct": 449,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          110.3,
-          449
+          131.7,
+          466.2
         ]
       },
       {
@@ -318,67 +298,127 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyupgradetouniqueshard.webp",
         "priceDiv": 0.013,
         "priceEx": 1.9,
-        "volumeDiv": 12.1,
-        "changePct": 441.9,
+        "volumeDiv": 13.1,
+        "changePct": 443.4,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          41.3,
-          441.9
+          54.5,
+          443.4
         ]
       },
       {
-        "id": "xophs-catalyst",
-        "name": "Xoph's Catalyst",
-        "category": "Breach",
-        "detailsId": "xophs-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystfire.webp",
-        "priceDiv": 0.074,
-        "priceEx": 11.1,
-        "volumeDiv": 125.7,
-        "changePct": 409.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          214.8,
-          409.3
-        ]
-      },
-      {
-        "id": "zalatls-soul-core-of-insulation",
-        "name": "Zalatl's Soul Core of Insulation",
-        "category": "SoulCores",
-        "detailsId": "zalatls-soul-core-of-insulation",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/newsoulcorelightning.webp",
-        "priceDiv": 0.201,
-        "priceEx": 30,
-        "volumeDiv": 9.4,
-        "changePct": 402.4,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          308.6,
-          402.4
-        ]
-      },
-      {
-        "id": "emergent-vigour",
-        "name": "Emergent Vigour",
+        "id": "rune-of-foundations",
+        "name": "Rune of Foundations",
         "category": "Runes",
-        "detailsId": "emergent-vigour",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/expeditionreligionancientaugment.webp",
-        "priceDiv": 4.98,
-        "priceEx": 742.5,
-        "volumeDiv": 34,
+        "detailsId": "rune-of-foundations",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune7.webp",
+        "priceDiv": 0.067,
+        "priceEx": 10.1,
+        "volumeDiv": 7.1,
+        "changePct": 438,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          156.4,
+          438
+        ]
+      },
+      {
+        "id": "gnawed-collarbone",
+        "name": "Gnawed Collarbone",
+        "category": "Abyss",
+        "detailsId": "gnawed-collarbone",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/gnawedclavicle.webp",
+        "priceDiv": 0.035,
+        "priceEx": 5.4,
+        "volumeDiv": 28.5,
+        "changePct": 435.2,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          142.2,
+          282.8,
+          435.2
+        ]
+      },
+      {
+        "id": "kurgals-gaze",
+        "name": "Kurgal's Gaze",
+        "category": "Abyss",
+        "detailsId": "kurgals-gaze",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/kurgalsgaze.webp",
+        "priceDiv": 5.33,
+        "priceEx": 804.8,
+        "volumeDiv": 10.7,
+        "changePct": 433.3,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          340,
+          433.3
+        ]
+      },
+      {
+        "id": "greater-iron-rune",
+        "name": "Greater Iron Rune",
+        "category": "Runes",
+        "detailsId": "greater-iron-rune",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/enhancerunetier2.webp",
+        "priceDiv": 0.084,
+        "priceEx": 12.6,
+        "volumeDiv": 586.4,
+        "changePct": 414.4,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          153.1,
+          368.8,
+          414.4
+        ]
+      },
+      {
+        "id": "rune-of-renown",
+        "name": "Rune of Renown",
+        "category": "Runes",
+        "detailsId": "rune-of-renown",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune5.webp",
+        "priceDiv": 0.121,
+        "priceEx": 18.2,
+        "volumeDiv": 28.5,
+        "changePct": 401.6,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          102.4,
+          401.6
+        ]
+      },
+      {
+        "id": "jiquanis-soul-core-of-quaking",
+        "name": "Jiquani's Soul Core of Quaking",
+        "category": "SoulCores",
+        "detailsId": "jiquanis-soul-core-of-quaking",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/raresoulcoreslams.webp",
+        "priceDiv": 0.262,
+        "priceEx": 39.6,
+        "volumeDiv": 5,
         "changePct": 397.6,
         "sparkline": [
           0,
@@ -386,8 +426,28 @@
           0,
           0,
           0,
-          98.4,
+          207.3,
           397.6
+        ]
+      },
+      {
+        "id": "soul-core-of-jiquani",
+        "name": "Soul Core of Jiquani",
+        "category": "SoulCores",
+        "detailsId": "soul-core-of-jiquani",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorelife.webp",
+        "priceDiv": 0.174,
+        "priceEx": 26.2,
+        "volumeDiv": 26.1,
+        "changePct": 397.5,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          397.5
         ]
       },
       {
@@ -396,118 +456,58 @@
         "category": "Runes",
         "detailsId": "greater-rune-of-tithing",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/lightningrunespecial2.webp",
-        "priceDiv": 0.218,
-        "priceEx": 32.5,
-        "volumeDiv": 2.3,
-        "changePct": 396,
+        "priceDiv": 0.216,
+        "priceEx": 32.6,
+        "volumeDiv": 2.5,
+        "changePct": 396.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          515.9,
-          396
+          527.6,
+          396.8
         ]
       },
       {
-        "id": "mirror",
-        "name": "Mirror of Kalandra",
-        "category": "Currency",
-        "detailsId": "mirror-of-kalandra",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyduplicate.webp",
-        "priceDiv": 487.1,
-        "priceEx": 72626.6,
-        "volumeDiv": 1380,
-        "changePct": 382.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          197,
-          382.3
-        ]
-      },
-      {
-        "id": "hayoxis-soul-core-of-heatproofing",
-        "name": "Hayoxi's Soul Core of Heatproofing",
-        "category": "SoulCores",
-        "detailsId": "hayoxis-soul-core-of-heatproofing",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/newsoulcoreice.webp",
-        "priceDiv": 0.255,
-        "priceEx": 38,
-        "volumeDiv": 12.1,
-        "changePct": 378.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          168.3,
-          378.3
-        ]
-      },
-      {
-        "id": "concentrated-liquid-fear",
-        "name": "Concentrated Liquid Fear",
-        "category": "Delirium",
-        "detailsId": "concentrated-liquid-fear",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/concentrateddistilledfear.webp",
-        "priceDiv": 1.37,
-        "priceEx": 204.3,
-        "volumeDiv": 524.1,
-        "changePct": 371.1,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          209.1,
-          371.1
-        ]
-      },
-      {
-        "id": "eshs-catalyst",
-        "name": "Esh's Catalyst",
+        "id": "xophs-catalyst",
+        "name": "Xoph's Catalyst",
         "category": "Breach",
-        "detailsId": "eshs-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystlightning.webp",
-        "priceDiv": 0.064,
-        "priceEx": 9.6,
-        "volumeDiv": 110.9,
-        "changePct": 370.7,
+        "detailsId": "xophs-catalyst",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystfire.webp",
+        "priceDiv": 0.076,
+        "priceEx": 11.5,
+        "volumeDiv": 133.9,
+        "changePct": 394.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          208,
-          370.7
+          201.4,
+          394.2
         ]
       },
       {
-        "id": "greater-vision-rune",
-        "name": "Greater Vision Rune",
+        "id": "emergent-vigour",
+        "name": "Emergent Vigour",
         "category": "Runes",
-        "detailsId": "greater-vision-rune",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/accuracyrunetier2.webp",
-        "priceDiv": 0.167,
-        "priceEx": 25,
-        "volumeDiv": 27.4,
-        "changePct": 370,
+        "detailsId": "emergent-vigour",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/expeditionreligionancientaugment.webp",
+        "priceDiv": 4.93,
+        "priceEx": 744.4,
+        "volumeDiv": 36.2,
+        "changePct": 393.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          66.2,
-          370
+          103,
+          393.2
         ]
       },
       {
@@ -516,18 +516,18 @@
         "category": "Ritual",
         "detailsId": "uhtreds-saga",
         "image": "https://assets.poe.ninja/poe2/items/omen/specialexpeditionpage4.webp",
-        "priceDiv": 0.171,
-        "priceEx": 25.4,
-        "volumeDiv": 41.3,
-        "changePct": 361.9,
+        "priceDiv": 0.164,
+        "priceEx": 24.7,
+        "volumeDiv": 41.5,
+        "changePct": 382.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          107,
-          361.9
+          132.4,
+          382.8
         ]
       },
       {
@@ -536,18 +536,18 @@
         "category": "Currency",
         "detailsId": "orb-of-chance",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyupgradetounique.webp",
-        "priceDiv": 0.159,
-        "priceEx": 23.8,
-        "volumeDiv": 2122,
-        "changePct": 357.2,
+        "priceDiv": 0.153,
+        "priceEx": 23,
+        "volumeDiv": 2174,
+        "changePct": 362.6,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          73.1,
-          357.2
+          94.1,
+          362.6
         ]
       }
     ],
@@ -558,18 +558,18 @@
         "category": "Currency",
         "detailsId": "chaos-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
-        "priceDiv": 0.042,
+        "priceDiv": 0.041,
         "priceEx": 6.2,
-        "volumeDiv": 51556,
-        "changePct": -27.2,
+        "volumeDiv": 53155,
+        "changePct": -27.9,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -16.9,
-          -27.2
+          -16.7,
+          -27.9
         ]
       },
       {
@@ -579,17 +579,17 @@
         "detailsId": "divine-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencymodvalues.webp",
         "priceDiv": 1,
-        "priceEx": 149.1,
-        "volumeDiv": 51556,
-        "changePct": 36.4,
+        "priceEx": 151,
+        "volumeDiv": 53155,
+        "changePct": 38.1,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          19.6,
-          36.4
+          19.5,
+          38.1
         ]
       },
       {
@@ -600,16 +600,16 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
         "priceDiv": 0.007,
         "priceEx": 1,
-        "volumeDiv": 16899,
-        "changePct": -82.2,
+        "volumeDiv": 17250,
+        "changePct": -84.3,
         "sparkline": [
           0,
           0,
           0,
           0,
-          -50.2,
-          -74.2,
-          -82.2
+          -56.9,
+          -77.4,
+          -84.3
         ]
       },
       {
@@ -618,18 +618,18 @@
         "category": "Currency",
         "detailsId": "perfect-jewellers-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollsocketnumbers03.webp",
-        "priceDiv": 1.19,
-        "priceEx": 177.4,
-        "volumeDiv": 5309,
-        "changePct": 37.5,
+        "priceDiv": 1.18,
+        "priceEx": 178.2,
+        "volumeDiv": 5454,
+        "changePct": 36.6,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          26.6,
-          37.5
+          26.9,
+          36.6
         ]
       },
       {
@@ -638,18 +638,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-abyssal-echoes",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssrerolloptions.webp",
-        "priceDiv": 2.29,
-        "priceEx": 341.4,
-        "volumeDiv": 3726,
-        "changePct": 226,
+        "priceDiv": 2.25,
+        "priceEx": 339.8,
+        "volumeDiv": 3851,
+        "changePct": 196.6,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          107.2,
-          226
+          92,
+          196.6
         ]
       },
       {
@@ -659,17 +659,17 @@
         "detailsId": "omen-of-light",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonannulremoveabyssmod.webp",
         "priceDiv": 6.01,
-        "priceEx": 896.1,
-        "volumeDiv": 3691,
-        "changePct": 144.8,
+        "priceEx": 907.5,
+        "volumeDiv": 3646,
+        "changePct": 132.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          44.9,
-          144.8
+          40.6,
+          132.2
         ]
       },
       {
@@ -678,38 +678,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-whittling",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens1dark.webp",
-        "priceDiv": 2.36,
-        "priceEx": 351.9,
-        "volumeDiv": 2713,
-        "changePct": -20.1,
+        "priceDiv": 2.29,
+        "priceEx": 345.8,
+        "volumeDiv": 2818,
+        "changePct": -22.4,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -9.3,
-          -20.1
-        ]
-      },
-      {
-        "id": "chance",
-        "name": "Orb of Chance",
-        "category": "Currency",
-        "detailsId": "orb-of-chance",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyupgradetounique.webp",
-        "priceDiv": 0.159,
-        "priceEx": 23.8,
-        "volumeDiv": 2122,
-        "changePct": 357.2,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          73.1,
-          357.2
+          -8.8,
+          -22.4
         ]
       },
       {
@@ -718,18 +698,38 @@
         "category": "Currency",
         "detailsId": "hinekoras-lock",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/hinekoraslock.webp",
-        "priceDiv": 153.7,
-        "priceEx": 22916.7,
-        "volumeDiv": 2074,
-        "changePct": 235.6,
+        "priceDiv": 155.6,
+        "priceEx": 23495.6,
+        "volumeDiv": 2178,
+        "changePct": 225.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          117.4,
-          235.6
+          115.7,
+          225.8
+        ]
+      },
+      {
+        "id": "chance",
+        "name": "Orb of Chance",
+        "category": "Currency",
+        "detailsId": "orb-of-chance",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyupgradetounique.webp",
+        "priceDiv": 0.153,
+        "priceEx": 23,
+        "volumeDiv": 2174,
+        "changePct": 362.6,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          94.1,
+          362.6
         ]
       },
       {
@@ -738,18 +738,18 @@
         "category": "Runes",
         "detailsId": "aldurs-legacy",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/gamewarpruneunique.webp",
-        "priceDiv": 17.1,
-        "priceEx": 2549.6,
-        "volumeDiv": 1616,
-        "changePct": 57.1,
+        "priceDiv": 17.81,
+        "priceEx": 2689.3,
+        "volumeDiv": 1751,
+        "changePct": 56.9,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          41.8,
-          57.1
+          42.3,
+          56.9
         ]
       },
       {
@@ -758,18 +758,18 @@
         "category": "Currency",
         "detailsId": "mirror-of-kalandra",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyduplicate.webp",
-        "priceDiv": 487.1,
-        "priceEx": 72626.6,
-        "volumeDiv": 1380,
-        "changePct": 382.3,
+        "priceDiv": 518.2,
+        "priceEx": 78248.2,
+        "volumeDiv": 1382,
+        "changePct": 272.1,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          197,
-          382.3
+          136.1,
+          272.1
         ]
       },
       {
@@ -778,18 +778,18 @@
         "category": "Currency",
         "detailsId": "fracturing-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/fracturingorb.webp",
-        "priceDiv": 2.27,
-        "priceEx": 338.5,
-        "volumeDiv": 1093,
-        "changePct": 36.5,
+        "priceDiv": 2.23,
+        "priceEx": 336.7,
+        "volumeDiv": 1137,
+        "changePct": 24.3,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -1.3,
-          36.5
+          -7.8,
+          24.3
         ]
       },
       {
@@ -798,38 +798,18 @@
         "category": "Expedition",
         "detailsId": "perfect-flux",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
-        "priceDiv": 4.89,
-        "priceEx": 729.1,
-        "volumeDiv": 1014,
-        "changePct": 114.4,
+        "priceDiv": 4.95,
+        "priceEx": 747.5,
+        "volumeDiv": 1061,
+        "changePct": 111.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          47.5,
-          114.4
-        ]
-      },
-      {
-        "id": "head-of-the-king",
-        "name": "Head of the King",
-        "category": "Fragments",
-        "detailsId": "head-of-the-king",
-        "image": "https://assets.poe.ninja/poe2/items/mapfragment/kingofthemisthead.webp",
-        "priceDiv": 2.69,
-        "priceEx": 401.1,
-        "volumeDiv": 973.6,
-        "changePct": -19.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -43.2,
-          -19.3
+          46.9,
+          111.8
         ]
       },
       {
@@ -838,18 +818,18 @@
         "category": "Currency",
         "detailsId": "perfect-exalted-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
-        "priceDiv": 0.787,
-        "priceEx": 117.3,
-        "volumeDiv": 965.3,
-        "changePct": 39.8,
+        "priceDiv": 0.806,
+        "priceEx": 121.7,
+        "volumeDiv": 1055,
+        "changePct": 58,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -14.7,
-          39.8
+          -5.1,
+          58
         ]
       },
       {
@@ -858,38 +838,38 @@
         "category": "Currency",
         "detailsId": "greater-chaos-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollrare.webp",
-        "priceDiv": 0.106,
-        "priceEx": 15.8,
-        "volumeDiv": 952.7,
-        "changePct": 109.4,
+        "priceDiv": 0.104,
+        "priceEx": 15.7,
+        "volumeDiv": 959.8,
+        "changePct": 93.9,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          71,
-          109.4
+          60.6,
+          93.9
         ]
       },
       {
-        "id": "omen-of-chance",
-        "name": "Omen of Chance",
-        "category": "Ritual",
-        "detailsId": "omen-of-chance",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonchancenotdestroy.webp",
-        "priceDiv": 18.43,
-        "priceEx": 2747.9,
-        "volumeDiv": 921.7,
-        "changePct": 47.5,
+        "id": "head-of-the-king",
+        "name": "Head of the King",
+        "category": "Fragments",
+        "detailsId": "head-of-the-king",
+        "image": "https://assets.poe.ninja/poe2/items/mapfragment/kingofthemisthead.webp",
+        "priceDiv": 2.56,
+        "priceEx": 386.6,
+        "volumeDiv": 948.8,
+        "changePct": -22.1,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          46.4,
-          47.5
+          -40.1,
+          -22.1
         ]
       },
       {
@@ -898,18 +878,38 @@
         "category": "Abyss",
         "detailsId": "ancient-jawbone",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/ancientjawbone.webp",
-        "priceDiv": 1.52,
-        "priceEx": 226.6,
-        "volumeDiv": 890.5,
-        "changePct": 43.1,
+        "priceDiv": 1.51,
+        "priceEx": 228,
+        "volumeDiv": 924.4,
+        "changePct": 67.6,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -5.1,
-          43.1
+          13.4,
+          67.6
+        ]
+      },
+      {
+        "id": "omen-of-chance",
+        "name": "Omen of Chance",
+        "category": "Ritual",
+        "detailsId": "omen-of-chance",
+        "image": "https://assets.poe.ninja/poe2/items/omen/omenonchancenotdestroy.webp",
+        "priceDiv": 17.05,
+        "priceEx": 2574.6,
+        "volumeDiv": 889.3,
+        "changePct": 30.3,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          37.2,
+          30.3
         ]
       },
       {
@@ -919,17 +919,17 @@
         "detailsId": "armourers-scrap",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyarmourquality.webp",
         "priceDiv": 0.014,
-        "priceEx": 2.1,
-        "volumeDiv": 850.2,
-        "changePct": 309.9,
+        "priceEx": 2,
+        "volumeDiv": 865.9,
+        "changePct": 1069,
         "sparkline": [
           0,
           0,
           0,
           0,
-          -42.3,
-          136,
-          309.9
+          74.4,
+          608.8,
+          1069
         ]
       },
       {
@@ -938,18 +938,18 @@
         "category": "Currency",
         "detailsId": "greater-exalted-orb",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
-        "priceDiv": 0.087,
-        "priceEx": 13,
-        "volumeDiv": 790.1,
-        "changePct": 56.3,
+        "priceDiv": 0.088,
+        "priceEx": 13.3,
+        "volumeDiv": 813.4,
+        "changePct": 61.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          46.6,
-          56.3
+          50.2,
+          61.2
         ]
       },
       {
@@ -958,18 +958,18 @@
         "category": "Currency",
         "detailsId": "orb-of-annulment",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/annullorb.webp",
-        "priceDiv": 0.142,
-        "priceEx": 21.1,
-        "volumeDiv": 742.8,
-        "changePct": -16.7,
+        "priceDiv": 0.143,
+        "priceEx": 21.6,
+        "volumeDiv": 761,
+        "changePct": -14.1,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -25.5,
-          -16.7
+          -23.4,
+          -14.1
         ]
       },
       {
@@ -978,58 +978,18 @@
         "category": "Delirium",
         "detailsId": "concentrated-liquid-isolation",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/concentrateddistilledisolation.webp",
-        "priceDiv": 6.93,
-        "priceEx": 1033.3,
-        "volumeDiv": 739,
-        "changePct": 192.5,
+        "priceDiv": 6.73,
+        "priceEx": 1016.2,
+        "volumeDiv": 737.2,
+        "changePct": 183,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          94.7,
-          192.5
-        ]
-      },
-      {
-        "id": "preserved-rib",
-        "name": "Preserved Rib",
-        "category": "Abyss",
-        "detailsId": "preserved-rib",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedribs.webp",
-        "priceDiv": 0.112,
-        "priceEx": 16.6,
-        "volumeDiv": 715.4,
-        "changePct": 33.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          35.3,
-          33.3
-        ]
-      },
-      {
-        "id": "preserved-collarbone",
-        "name": "Preserved Collarbone",
-        "category": "Abyss",
-        "detailsId": "preserved-collarbone",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedcalvicle.webp",
-        "priceDiv": 0.245,
-        "priceEx": 36.6,
-        "volumeDiv": 680.6,
-        "changePct": 47.7,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          21.4,
-          47.7
+          99.9,
+          183
         ]
       },
       {
@@ -1038,40 +998,80 @@
         "category": "Fragments",
         "detailsId": "weathered-crisis-fragment",
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey3.webp",
-        "priceDiv": 2.81,
-        "priceEx": 419,
-        "volumeDiv": 676.1,
-        "changePct": 864,
+        "priceDiv": 2.83,
+        "priceEx": 427.3,
+        "volumeDiv": 735.7,
+        "changePct": 573.1,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          348.1,
-          864
+          222,
+          573.1
+        ]
+      },
+      {
+        "id": "preserved-rib",
+        "name": "Preserved Rib",
+        "category": "Abyss",
+        "detailsId": "preserved-rib",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedribs.webp",
+        "priceDiv": 0.11,
+        "priceEx": 16.5,
+        "volumeDiv": 710,
+        "changePct": 32.4,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          36.2,
+          32.4
+        ]
+      },
+      {
+        "id": "preserved-collarbone",
+        "name": "Preserved Collarbone",
+        "category": "Abyss",
+        "detailsId": "preserved-collarbone",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedcalvicle.webp",
+        "priceDiv": 0.239,
+        "priceEx": 36.1,
+        "volumeDiv": 702.8,
+        "changePct": 43.1,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          19.7,
+          43.1
         ]
       }
     ],
     "dropping": [
       {
-        "id": "lesser-jewellers-orb",
-        "name": "Lesser Jeweller's Orb",
+        "id": "greater-orb-of-augmentation",
+        "name": "Greater Orb of Augmentation",
         "category": "Currency",
-        "detailsId": "lesser-jewellers-orb",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollsocketnumbers01.webp",
-        "priceDiv": 0.001,
-        "priceEx": 0.1,
-        "volumeDiv": 5.7,
-        "changePct": -87.9,
+        "detailsId": "greater-orb-of-augmentation",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtomagic.webp",
+        "priceDiv": 0.003,
+        "priceEx": 0.4,
+        "volumeDiv": 42.8,
+        "changePct": -87.1,
         "sparkline": [
           0,
           0,
           0,
           0,
-          -70.9,
-          -84.7,
-          -87.9
+          -89.2,
+          -89.6,
+          -87.1
         ]
       },
       {
@@ -1082,16 +1082,36 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyaddmodtorare.webp",
         "priceDiv": 0.007,
         "priceEx": 1,
-        "volumeDiv": 16899,
-        "changePct": -82.2,
+        "volumeDiv": 17250,
+        "changePct": -84.3,
         "sparkline": [
           0,
           0,
           0,
           0,
-          -50.2,
-          -74.2,
-          -82.2
+          -56.9,
+          -77.4,
+          -84.3
+        ]
+      },
+      {
+        "id": "lesser-jewellers-orb",
+        "name": "Lesser Jeweller's Orb",
+        "category": "Currency",
+        "detailsId": "lesser-jewellers-orb",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/currencyrerollsocketnumbers01.webp",
+        "priceDiv": 0.001,
+        "priceEx": 0.1,
+        "volumeDiv": 6,
+        "changePct": -82.3,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          -60,
+          -78.2,
+          -82.3
         ]
       },
       {
@@ -1100,218 +1120,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-the-liege",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssguarenteedlichtypemod2.webp",
-        "priceDiv": 0.019,
-        "priceEx": 2.8,
-        "volumeDiv": 16.4,
-        "changePct": -73.6,
+        "priceDiv": 0.017,
+        "priceEx": 2.6,
+        "volumeDiv": 16,
+        "changePct": -77.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -59.6,
-          -73.6
-        ]
-      },
-      {
-        "id": "ancient-concentrated-liquid-isolation",
-        "name": "Ancient Concentrated Liquid Isolation",
-        "category": "Delirium",
-        "detailsId": "ancient-concentrated-liquid-isolation",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timelostconcentrateddistilledisolation.webp",
-        "priceDiv": 0.339,
-        "priceEx": 50.5,
-        "volumeDiv": 4.4,
-        "changePct": -64.8,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          -64.8
-        ]
-      },
-      {
-        "id": "perfect-essence-of-sorcery",
-        "name": "Perfect Essence of Sorcery",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-sorcery",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/casteressenceperfect.webp",
-        "priceDiv": 0.021,
-        "priceEx": 3.1,
-        "volumeDiv": 5.7,
-        "changePct": -62.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -58,
-          -62.3
-        ]
-      },
-      {
-        "id": "omen-of-dextral-crystallisation",
-        "name": "Omen of Dextral Crystallisation",
-        "category": "Ritual",
-        "detailsId": "omen-of-dextral-crystallisation",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonperfectessencesuffix.webp",
-        "priceDiv": 0.382,
-        "priceEx": 56.9,
-        "volumeDiv": 180.2,
-        "changePct": -57.1,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -20,
-          -57.1
-        ]
-      },
-      {
-        "id": "origin-cradle",
-        "name": "Origin Cradle",
-        "category": "Fragments",
-        "detailsId": "origin-cradle",
-        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/precursoregg.webp",
-        "priceDiv": 0.519,
-        "priceEx": 77.4,
-        "volumeDiv": 118.5,
-        "changePct": -54.9,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -12.3,
-          -54.9
-        ]
-      },
-      {
-        "id": "against-the-darkness",
-        "name": "Zarokh's Reliquary Key: Against the Darkness",
-        "category": "Fragments",
-        "detailsId": "zarokhs-reliquary-key:-against-the-darkness",
-        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeysanctum2.webp",
-        "priceDiv": 9,
-        "priceEx": 1341.9,
-        "volumeDiv": 3,
-        "changePct": -50,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          -50
-        ]
-      },
-      {
-        "id": "omen-of-sanctification",
-        "name": "Omen of Sanctification",
-        "category": "Ritual",
-        "detailsId": "omen-of-sanctification",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenondivinesanctify.webp",
-        "priceDiv": 0.161,
-        "priceEx": 24,
-        "volumeDiv": 5.3,
-        "changePct": -46.7,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          -46.7
-        ]
-      },
-      {
-        "id": "perfect-essence-of-abrasion",
-        "name": "Perfect Essence of Abrasion",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-abrasion",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/physicalessenceperfect.webp",
-        "priceDiv": 0.027,
-        "priceEx": 4.1,
-        "volumeDiv": 8.7,
-        "changePct": -46.5,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -50.8,
-          -46.5
-        ]
-      },
-      {
-        "id": "vaal-armourers-infuser",
-        "name": "Vaal Armourer's Infuser",
-        "category": "Currency",
-        "detailsId": "vaal-armourers-infuser",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/vaakarmourersscrap.webp",
-        "priceDiv": 0.114,
-        "priceEx": 16.9,
-        "volumeDiv": 32.7,
-        "changePct": -45.5,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -48.3,
-          -45.5
-        ]
-      },
-      {
-        "id": "call-of-the-shadows",
-        "name": "Call of the Shadows",
-        "category": "Fragments",
-        "detailsId": "call-of-the-shadows",
-        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/ritualeffigypieces.webp",
-        "priceDiv": 0.305,
-        "priceEx": 45.5,
-        "volumeDiv": 383.7,
-        "changePct": -45.3,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          -45.3
-        ]
-      },
-      {
-        "id": "adaptive-catalyst",
-        "name": "Adaptive Catalyst",
-        "category": "Breach",
-        "detailsId": "adaptive-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystattribute.webp",
-        "priceDiv": 0.018,
-        "priceEx": 2.7,
-        "volumeDiv": 35.4,
-        "changePct": -43.9,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          -29.1,
-          -43.9
+          -62.9,
+          -77.2
         ]
       },
       {
@@ -1322,36 +1142,216 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greaterdefencesessence.webp",
         "priceDiv": 0.008,
         "priceEx": 1.2,
-        "volumeDiv": 11.3,
-        "changePct": -43.2,
+        "volumeDiv": 12,
+        "changePct": -75.8,
         "sparkline": [
           0,
           0,
           0,
           0,
-          0,
-          -38.6,
-          -43.2
+          -62.5,
+          -74.8,
+          -75.8
         ]
       },
       {
-        "id": "greater-essence-of-sorcery",
-        "name": "Greater Essence of Sorcery",
-        "category": "Essences",
-        "detailsId": "greater-essence-of-sorcery",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greatercasteressence.webp",
-        "priceDiv": 0.005,
-        "priceEx": 0.8,
-        "volumeDiv": 2.4,
-        "changePct": -43.1,
+        "id": "ancient-concentrated-liquid-isolation",
+        "name": "Ancient Concentrated Liquid Isolation",
+        "category": "Delirium",
+        "detailsId": "ancient-concentrated-liquid-isolation",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timelostconcentrateddistilledisolation.webp",
+        "priceDiv": 0.322,
+        "priceEx": 48.5,
+        "volumeDiv": 4.3,
+        "changePct": -66.2,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -42.2,
-          -43.1
+          0,
+          -66.2
+        ]
+      },
+      {
+        "id": "perfect-essence-of-sorcery",
+        "name": "Perfect Essence of Sorcery",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-sorcery",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/casteressenceperfect.webp",
+        "priceDiv": 0.021,
+        "priceEx": 3.2,
+        "volumeDiv": 5.8,
+        "changePct": -56.1,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -51.4,
+          -56.1
+        ]
+      },
+      {
+        "id": "origin-cradle",
+        "name": "Origin Cradle",
+        "category": "Fragments",
+        "detailsId": "origin-cradle",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/precursoregg.webp",
+        "priceDiv": 0.502,
+        "priceEx": 75.8,
+        "volumeDiv": 116.6,
+        "changePct": -55.7,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -12.4,
+          -55.7
+        ]
+      },
+      {
+        "id": "omen-of-dextral-crystallisation",
+        "name": "Omen of Dextral Crystallisation",
+        "category": "Ritual",
+        "detailsId": "omen-of-dextral-crystallisation",
+        "image": "https://assets.poe.ninja/poe2/items/omen/omenonperfectessencesuffix.webp",
+        "priceDiv": 0.383,
+        "priceEx": 57.8,
+        "volumeDiv": 184.7,
+        "changePct": -55.1,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -19.6,
+          -55.1
+        ]
+      },
+      {
+        "id": "against-the-darkness",
+        "name": "Zarokh's Reliquary Key: Against the Darkness",
+        "category": "Fragments",
+        "detailsId": "zarokhs-reliquary-key:-against-the-darkness",
+        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeysanctum2.webp",
+        "priceDiv": 8.75,
+        "priceEx": 1321.3,
+        "volumeDiv": 5.8,
+        "changePct": -47,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -47
+        ]
+      },
+      {
+        "id": "vaal-armourers-infuser",
+        "name": "Vaal Armourer's Infuser",
+        "category": "Currency",
+        "detailsId": "vaal-armourers-infuser",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/vaakarmourersscrap.webp",
+        "priceDiv": 0.113,
+        "priceEx": 17.1,
+        "volumeDiv": 32.1,
+        "changePct": -44.8,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -48.5,
+          -44.8
+        ]
+      },
+      {
+        "id": "perfect-essence-of-abrasion",
+        "name": "Perfect Essence of Abrasion",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-abrasion",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/physicalessenceperfect.webp",
+        "priceDiv": 0.028,
+        "priceEx": 4.3,
+        "volumeDiv": 9,
+        "changePct": -41.9,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -49.6,
+          -41.9
+        ]
+      },
+      {
+        "id": "omen-of-sanctification",
+        "name": "Omen of Sanctification",
+        "category": "Ritual",
+        "detailsId": "omen-of-sanctification",
+        "image": "https://assets.poe.ninja/poe2/items/omen/omenondivinesanctify.webp",
+        "priceDiv": 0.184,
+        "priceEx": 27.7,
+        "volumeDiv": 6.1,
+        "changePct": -41.7,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -41.7
+        ]
+      },
+      {
+        "id": "preserved-jawbone",
+        "name": "Preserved Jawbone",
+        "category": "Abyss",
+        "detailsId": "preserved-jawbone",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedjawbone.webp",
+        "priceDiv": 0.027,
+        "priceEx": 4.1,
+        "volumeDiv": 182.8,
+        "changePct": -38.7,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -32,
+          -38.7
+        ]
+      },
+      {
+        "id": "origin-core",
+        "name": "Origin Core",
+        "category": "Fragments",
+        "detailsId": "origin-core",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/precursorseedeggcombined.webp",
+        "priceDiv": 2.04,
+        "priceEx": 308,
+        "volumeDiv": 187.9,
+        "changePct": -37.2,
+        "sparkline": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -37.2
         ]
       }
     ]
