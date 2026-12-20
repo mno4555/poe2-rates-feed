@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-20T07:42:08.194Z",
+  "updatedAt": "2026-12-20T08:33:03.967Z",
   "intervalMinutes": 30,
   "divineEx": 296.8,
   "rates": {
@@ -151,43 +151,23 @@
         ]
       },
       {
-        "id": "olroths-reliquary-key",
-        "name": "Olroth's Reliquary Key",
-        "category": "Fragments",
-        "detailsId": "olroths-reliquary-key",
-        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyexpedition.webp",
-        "priceDiv": 0.698,
-        "priceEx": 207.1,
-        "volumeDiv": 3.5,
-        "changePct": 1457,
-        "sparkline": [
-          0,
-          1300,
-          2094,
-          1789,
-          1958,
-          1902,
-          1457
-        ]
-      },
-      {
         "id": "the-arbiters-reliquary-key",
         "name": "The Arbiter's Reliquary Key",
         "category": "Fragments",
         "detailsId": "the-arbiters-reliquary-key",
         "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeypinnacle.webp",
-        "priceDiv": 12.16,
-        "priceEx": 3609.1,
-        "volumeDiv": 125.7,
-        "changePct": 1116,
+        "priceDiv": 11.44,
+        "priceEx": 3382.8,
+        "volumeDiv": 139.2,
+        "changePct": 1044,
         "sparkline": [
-          408.4,
-          537,
-          535.2,
-          570.7,
-          688.9,
-          770.9,
-          1116
+          413.2,
+          534.4,
+          537.6,
+          573.1,
+          704.5,
+          772.5,
+          1044
         ]
       },
       {
@@ -216,18 +196,18 @@
         "category": "Fragments",
         "detailsId": "the-trialmasters-reliquary-key",
         "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyultimatum.webp",
-        "priceDiv": 10.08,
-        "priceEx": 2991.7,
-        "volumeDiv": 67.2,
-        "changePct": 907.5,
+        "priceDiv": 10.36,
+        "priceEx": 3063.5,
+        "volumeDiv": 62.2,
+        "changePct": 936.1,
         "sparkline": [
-          236.8,
-          284.9,
-          253.5,
-          305.3,
-          1001,
-          1210,
-          907.5
+          234.8,
+          290,
+          255.2,
+          310.5,
+          978.7,
+          1200,
+          936.1
         ]
       },
       {
@@ -331,6 +311,26 @@
         ]
       },
       {
+        "id": "azmeri-reliquary-key",
+        "name": "Azmeri Reliquary Key",
+        "category": "Fragments",
+        "detailsId": "azmeri-reliquary-key",
+        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyazmeri.webp",
+        "priceDiv": 132.8,
+        "priceEx": 39269,
+        "volumeDiv": 287.7,
+        "changePct": 658.7,
+        "sparkline": [
+          65,
+          167.1,
+          314.9,
+          471.6,
+          584,
+          681,
+          658.7
+        ]
+      },
+      {
         "id": "aldurs-legacy",
         "name": "Aldur's Legacy",
         "category": "Runes",
@@ -368,26 +368,6 @@
           553.1,
           782.8,
           623
-        ]
-      },
-      {
-        "id": "tangmazus-reliquary-key",
-        "name": "Tangmazu's Reliquary Key",
-        "category": "Fragments",
-        "detailsId": "tangmazus-reliquary-key",
-        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeydelirium.webp",
-        "priceDiv": 36.09,
-        "priceEx": 10711.5,
-        "volumeDiv": 132.3,
-        "changePct": 621.8,
-        "sparkline": [
-          0,
-          0,
-          21.1,
-          54.1,
-          525.1,
-          513.7,
-          621.8
         ]
       },
       {
@@ -548,6 +528,26 @@
           117.7,
           279.9,
           514.9
+        ]
+      },
+      {
+        "id": "soul-core-of-ticaba",
+        "name": "Soul Core of Ticaba",
+        "category": "SoulCores",
+        "detailsId": "soul-core-of-ticaba",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/greatersoulcorecrit.webp",
+        "priceDiv": 0.044,
+        "priceEx": 13.1,
+        "volumeDiv": 7.3,
+        "changePct": 491.7,
+        "sparkline": [
+          60.6,
+          118.3,
+          200,
+          306.2,
+          449.3,
+          416.5,
+          491.7
         ]
       }
     ],
@@ -853,6 +853,26 @@
         ]
       },
       {
+        "id": "weathered-crisis-fragment",
+        "name": "Weathered Crisis Fragment",
+        "category": "Fragments",
+        "detailsId": "weathered-crisis-fragment",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey3.webp",
+        "priceDiv": 3.66,
+        "priceEx": 1082.3,
+        "volumeDiv": 4498,
+        "changePct": 191.1,
+        "sparkline": [
+          71.7,
+          119.6,
+          111.5,
+          152,
+          52.6,
+          74.4,
+          191.1
+        ]
+      },
+      {
         "id": "perfect-orb-of-augmentation",
         "name": "Perfect Orb of Augmentation",
         "category": "Currency",
@@ -870,26 +890,6 @@
           38.7,
           39.3,
           77.5
-        ]
-      },
-      {
-        "id": "weathered-crisis-fragment",
-        "name": "Weathered Crisis Fragment",
-        "category": "Fragments",
-        "detailsId": "weathered-crisis-fragment",
-        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey3.webp",
-        "priceDiv": 3.6,
-        "priceEx": 1068.5,
-        "volumeDiv": 4110,
-        "changePct": 220.7,
-        "sparkline": [
-          86.8,
-          146.9,
-          134.2,
-          186.3,
-          71.5,
-          92.1,
-          220.7
         ]
       },
       {
@@ -993,6 +993,26 @@
         ]
       },
       {
+        "id": "head-of-the-king",
+        "name": "Head of the King",
+        "category": "Fragments",
+        "detailsId": "head-of-the-king",
+        "image": "https://assets.poe.ninja/poe2/items/mapfragment/kingofthemisthead.webp",
+        "priceDiv": 1.46,
+        "priceEx": 431.7,
+        "volumeDiv": 3191,
+        "changePct": -24.8,
+        "sparkline": [
+          42.4,
+          35.3,
+          -3.3,
+          -7.6,
+          -25.1,
+          -33.3,
+          -24.8
+        ]
+      },
+      {
         "id": "greater-chaos-orb",
         "name": "Greater Chaos Orb",
         "category": "Currency",
@@ -1013,43 +1033,23 @@
         ]
       },
       {
-        "id": "head-of-the-king",
-        "name": "Head of the King",
+        "id": "ancient-crisis-fragment",
+        "name": "Ancient Crisis Fragment",
         "category": "Fragments",
-        "detailsId": "head-of-the-king",
-        "image": "https://assets.poe.ninja/poe2/items/mapfragment/kingofthemisthead.webp",
-        "priceDiv": 1.5,
-        "priceEx": 445.2,
-        "volumeDiv": 3066,
-        "changePct": -28.9,
+        "detailsId": "ancient-crisis-fragment",
+        "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey1.webp",
+        "priceDiv": 2.35,
+        "priceEx": 694.9,
+        "volumeDiv": 2870,
+        "changePct": 196.2,
         "sparkline": [
-          29.2,
-          25.1,
-          -10.8,
-          -15.1,
-          -30.7,
-          -39.8,
-          -28.9
-        ]
-      },
-      {
-        "id": "omen-of-sinistral-annulment",
-        "name": "Omen of Sinistral Annulment",
-        "category": "Ritual",
-        "detailsId": "omen-of-sinistral-annulment",
-        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens2purple.webp",
-        "priceDiv": 3.83,
-        "priceEx": 1136.7,
-        "volumeDiv": 2869,
-        "changePct": 30.7,
-        "sparkline": [
-          -20.6,
-          -28.6,
-          -18.7,
-          -11.7,
-          6.2,
-          24.3,
-          30.7
+          114.1,
+          229.9,
+          227.6,
+          180.8,
+          129.1,
+          182.6,
+          196.2
         ]
       }
     ],
@@ -1062,16 +1062,16 @@
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/ritualeffigypieces.webp",
         "priceDiv": 0.032,
         "priceEx": 9.4,
-        "volumeDiv": 173.2,
-        "changePct": -93.7,
+        "volumeDiv": 179.4,
+        "changePct": -94,
         "sparkline": [
-          -5.3,
-          -55.4,
-          -69.7,
-          -85.1,
-          -90.3,
-          -93,
-          -93.7
+          -11.7,
+          -57.7,
+          -72,
+          -86,
+          -91.1,
+          -93.3,
+          -94
         ]
       },
       {
