@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-21T11:15:48.099Z",
+  "updatedAt": "2026-12-21T12:10:51.497Z",
   "intervalMinutes": 30,
   "divineEx": 300,
   "rates": {
@@ -1140,18 +1140,18 @@
         "category": "Delirium",
         "detailsId": "ancient-liquid-despair",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timelostdistilleddespair.webp",
-        "priceDiv": 0.039,
-        "priceEx": 11.7,
-        "volumeDiv": 2.8,
-        "changePct": -83.9,
+        "priceDiv": 0.04,
+        "priceEx": 12.1,
+        "volumeDiv": 3.2,
+        "changePct": -82.2,
         "sparkline": [
-          -9.7,
-          -53.5,
-          -53,
-          -74.4,
-          -66.6,
-          -68.5,
-          -83.9
+          -7,
+          -53.7,
+          -49.2,
+          -73.6,
+          -64.5,
+          -67.9,
+          -82.2
         ]
       },
       {
@@ -1192,6 +1192,26 @@
           -70.9,
           -72.8,
           -78.3
+        ]
+      },
+      {
+        "id": "ancient-concentrated-liquid-fear",
+        "name": "Ancient Concentrated Liquid Fear",
+        "category": "Delirium",
+        "detailsId": "ancient-concentrated-liquid-fear",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timelostconcentrateddistilledfear.webp",
+        "priceDiv": 0.07,
+        "priceEx": 21,
+        "volumeDiv": 4.3,
+        "changePct": -76.8,
+        "sparkline": [
+          -7.6,
+          -44.7,
+          -56.9,
+          -75.4,
+          -74.9,
+          -74.2,
+          -76.8
         ]
       },
       {
@@ -1275,6 +1295,26 @@
         ]
       },
       {
+        "id": "liquid-paranoia",
+        "name": "Liquid Paranoia",
+        "category": "Delirium",
+        "detailsId": "liquid-paranoia",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/distilledparanoia.webp",
+        "priceDiv": 0.029,
+        "priceEx": 8.8,
+        "volumeDiv": 19.7,
+        "changePct": -73.9,
+        "sparkline": [
+          -16.3,
+          -30.5,
+          -48.5,
+          -60.6,
+          -67.5,
+          -73.5,
+          -73.9
+        ]
+      },
+      {
         "id": "soul-core-of-puhuarte",
         "name": "Soul Core of Puhuarte",
         "category": "SoulCores",
@@ -1295,63 +1335,23 @@
         ]
       },
       {
-        "id": "liquid-paranoia",
-        "name": "Liquid Paranoia",
-        "category": "Delirium",
-        "detailsId": "liquid-paranoia",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/distilledparanoia.webp",
-        "priceDiv": 0.029,
-        "priceEx": 8.8,
-        "volumeDiv": 19.6,
-        "changePct": -73.2,
-        "sparkline": [
-          -12.9,
-          -27.3,
-          -45.8,
-          -58.1,
-          -66.5,
-          -71.9,
-          -73.2
-        ]
-      },
-      {
         "id": "potent-liquid-contempt",
         "name": "Potent Liquid Contempt",
         "category": "Delirium",
         "detailsId": "potent-liquid-contempt",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/uniquebeastemotion.webp",
-        "priceDiv": 0.149,
-        "priceEx": 45,
-        "volumeDiv": 42.1,
-        "changePct": -72.7,
+        "priceDiv": 0.139,
+        "priceEx": 41.7,
+        "volumeDiv": 37.7,
+        "changePct": -73,
         "sparkline": [
-          -35.6,
-          -32.6,
-          -52,
-          -59.7,
-          -60.9,
-          -65.9,
-          -72.7
-        ]
-      },
-      {
-        "id": "omen-of-the-liege",
-        "name": "Omen of the Liege",
-        "category": "Ritual",
-        "detailsId": "omen-of-the-liege",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssguarenteedlichtypemod2.webp",
-        "priceDiv": 0.003,
-        "priceEx": 1,
-        "volumeDiv": 3.2,
-        "changePct": -70,
-        "sparkline": [
-          -19.2,
-          -23.5,
-          -45.9,
-          -63.6,
-          -62.5,
-          -54.4,
-          -70
+          -29.1,
+          -36,
+          -49.3,
+          -58,
+          -58.5,
+          -64.9,
+          -73
         ]
       }
     ]
