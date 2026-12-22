@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-22T19:40:23.768Z",
+  "updatedAt": "2026-12-22T20:32:21.486Z",
   "intervalMinutes": 30,
   "divineEx": 304.7,
   "rates": {
@@ -28,10 +28,10 @@
     "vaal": 4.2,
     "artificer": 0.81,
     "quality_mat": 1.98,
-    "rune_basic": 17.4,
+    "rune_basic": 17.8,
     "soul_core": 24.2,
-    "essence": 3.89,
-    "perfect_essence": 3.32,
+    "essence": 4.17,
+    "perfect_essence": 3.19,
     "desecration": 7.16,
     "fracture": 725.2,
     "runeforge": 30.5,
@@ -48,7 +48,7 @@
     "omen_greater_annul": 240
   },
   "trending": {
-    "totalTracked": 348,
+    "totalTracked": 345,
     "surging": [
       {
         "id": "tangmazus-reliquary-key",
@@ -111,6 +111,26 @@
         ]
       },
       {
+        "id": "lesser-robust-rune",
+        "name": "Lesser Robust Rune",
+        "category": "Runes",
+        "detailsId": "lesser-robust-rune",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/strengthrunetier1.webp",
+        "priceDiv": 0.033,
+        "priceEx": 10.2,
+        "volumeDiv": 3.1,
+        "changePct": 605.6,
+        "sparkline": [
+          160.4,
+          181.5,
+          244.1,
+          249.5,
+          254.7,
+          389.8,
+          605.6
+        ]
+      },
+      {
         "id": "core-destabiliser",
         "name": "Core Destabiliser",
         "category": "Currency",
@@ -151,26 +171,6 @@
         ]
       },
       {
-        "id": "rune-of-the-hunt",
-        "name": "Rune of the Hunt",
-        "category": "Runes",
-        "detailsId": "rune-of-the-hunt",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune2.webp",
-        "priceDiv": 0.051,
-        "priceEx": 15.3,
-        "volumeDiv": 10.2,
-        "changePct": 492.2,
-        "sparkline": [
-          -0.1,
-          -0.3,
-          16.1,
-          69.9,
-          265.1,
-          330.5,
-          492.2
-        ]
-      },
-      {
         "id": "against-the-darkness",
         "name": "Zarokh's Reliquary Key: Against the Darkness",
         "category": "Fragments",
@@ -191,23 +191,23 @@
         ]
       },
       {
-        "id": "perfect-essence-of-the-infinite",
-        "name": "Perfect Essence of the Infinite",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-the-infinite",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/attributeessenceperfect.webp",
-        "priceDiv": 0.014,
-        "priceEx": 4.2,
-        "volumeDiv": 12.6,
-        "changePct": 481.2,
+        "id": "rune-of-the-hunt",
+        "name": "Rune of the Hunt",
+        "category": "Runes",
+        "detailsId": "rune-of-the-hunt",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune2.webp",
+        "priceDiv": 0.047,
+        "priceEx": 14.4,
+        "volumeDiv": 9.3,
+        "changePct": 473.2,
         "sparkline": [
-          92.5,
-          98.8,
-          150.6,
-          122.4,
-          274.6,
-          333.5,
-          481.2
+          2.7,
+          3.6,
+          22.5,
+          71.7,
+          290.3,
+          331.1,
+          473.2
         ]
       },
       {
@@ -231,6 +231,46 @@
         ]
       },
       {
+        "id": "perfect-essence-of-the-infinite",
+        "name": "Perfect Essence of the Infinite",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-the-infinite",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/attributeessenceperfect.webp",
+        "priceDiv": 0.014,
+        "priceEx": 4.1,
+        "volumeDiv": 12.5,
+        "changePct": 421.8,
+        "sparkline": [
+          76,
+          82.5,
+          129.9,
+          110.5,
+          240.1,
+          307.6,
+          421.8
+        ]
+      },
+      {
+        "id": "lesser-body-rune",
+        "name": "Lesser Body Rune",
+        "category": "Runes",
+        "detailsId": "lesser-body-rune",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/liferunetier1.webp",
+        "priceDiv": 0.037,
+        "priceEx": 11.4,
+        "volumeDiv": 9.8,
+        "changePct": 406.6,
+        "sparkline": [
+          58.8,
+          126.5,
+          165,
+          146.8,
+          251.8,
+          337.3,
+          406.6
+        ]
+      },
+      {
         "id": "architects-orb",
         "name": "Architect's Orb",
         "category": "Currency",
@@ -248,46 +288,6 @@
           170.2,
           325.5,
           393
-        ]
-      },
-      {
-        "id": "lesser-body-rune",
-        "name": "Lesser Body Rune",
-        "category": "Runes",
-        "detailsId": "lesser-body-rune",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/liferunetier1.webp",
-        "priceDiv": 0.037,
-        "priceEx": 11.1,
-        "volumeDiv": 9.7,
-        "changePct": 381.2,
-        "sparkline": [
-          52,
-          118.2,
-          159,
-          141.2,
-          241.7,
-          338,
-          381.2
-        ]
-      },
-      {
-        "id": "perfect-essence-of-haste",
-        "name": "Perfect Essence of Haste",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-haste",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/speedessenceperfect.webp",
-        "priceDiv": 0.062,
-        "priceEx": 18.7,
-        "volumeDiv": 33.2,
-        "changePct": 370.3,
-        "sparkline": [
-          17.5,
-          52.7,
-          69.3,
-          67.2,
-          90,
-          156.2,
-          370.3
         ]
       },
       {
@@ -371,26 +371,6 @@
         ]
       },
       {
-        "id": "essence-of-horror",
-        "name": "Essence of Horror",
-        "category": "Essences",
-        "detailsId": "essence-of-horror",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/corruptedessencehorror.webp",
-        "priceDiv": 0.634,
-        "priceEx": 192,
-        "volumeDiv": 382.1,
-        "changePct": 327.5,
-        "sparkline": [
-          47.8,
-          28.5,
-          49.1,
-          30.3,
-          100.4,
-          412.5,
-          327.5
-        ]
-      },
-      {
         "id": "soul-core-of-zantipi",
         "name": "Soul Core of Zantipi",
         "category": "SoulCores",
@@ -408,6 +388,46 @@
           180.6,
           316.7,
           323.8
+        ]
+      },
+      {
+        "id": "perfect-essence-of-haste",
+        "name": "Perfect Essence of Haste",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-haste",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/speedessenceperfect.webp",
+        "priceDiv": 0.061,
+        "priceEx": 18.7,
+        "volumeDiv": 33.3,
+        "changePct": 323.1,
+        "sparkline": [
+          5.2,
+          37.2,
+          55.5,
+          46.2,
+          72.5,
+          142,
+          323.1
+        ]
+      },
+      {
+        "id": "essence-of-horror",
+        "name": "Essence of Horror",
+        "category": "Essences",
+        "detailsId": "essence-of-horror",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/corruptedessencehorror.webp",
+        "priceDiv": 0.626,
+        "priceEx": 190.7,
+        "volumeDiv": 378.9,
+        "changePct": 320.9,
+        "sparkline": [
+          46.4,
+          28.2,
+          47.7,
+          30.8,
+          126.4,
+          371.4,
+          320.9
         ]
       },
       {
@@ -451,6 +471,46 @@
         ]
       },
       {
+        "id": "greater-rune-of-alacrity",
+        "name": "Greater Rune of Alacrity",
+        "category": "Runes",
+        "detailsId": "greater-rune-of-alacrity",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/lightningrunespecial3.webp",
+        "priceDiv": 5.61,
+        "priceEx": 1709.4,
+        "volumeDiv": 1089,
+        "changePct": 292.7,
+        "sparkline": [
+          67,
+          118.9,
+          89.7,
+          131,
+          263.7,
+          310.5,
+          292.7
+        ]
+      },
+      {
+        "id": "perfect-essence-of-grounding",
+        "name": "Perfect Essence of Grounding",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-grounding",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/lightningresistanceessenceperfect.webp",
+        "priceDiv": 0.011,
+        "priceEx": 3.3,
+        "volumeDiv": 4.3,
+        "changePct": 287,
+        "sparkline": [
+          45.3,
+          116.9,
+          167.4,
+          183.6,
+          267.7,
+          404.6,
+          287
+        ]
+      },
+      {
         "id": "perfect-flux",
         "name": "Perfect Flux",
         "category": "Expedition",
@@ -471,46 +531,6 @@
         ]
       },
       {
-        "id": "perfect-essence-of-grounding",
-        "name": "Perfect Essence of Grounding",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-grounding",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/lightningresistanceessenceperfect.webp",
-        "priceDiv": 0.011,
-        "priceEx": 3.4,
-        "volumeDiv": 4.3,
-        "changePct": 277.5,
-        "sparkline": [
-          31.5,
-          98.5,
-          155.7,
-          160.2,
-          226.2,
-          337.9,
-          277.5
-        ]
-      },
-      {
-        "id": "greater-rune-of-alacrity",
-        "name": "Greater Rune of Alacrity",
-        "category": "Runes",
-        "detailsId": "greater-rune-of-alacrity",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/lightningrunespecial3.webp",
-        "priceDiv": 5.57,
-        "priceEx": 1688.3,
-        "volumeDiv": 1071,
-        "changePct": 269.3,
-        "sparkline": [
-          53.1,
-          109.6,
-          80.1,
-          116.1,
-          243,
-          289.3,
-          269.3
-        ]
-      },
-      {
         "id": "soul-core-of-xopec",
         "name": "Soul Core of Xopec",
         "category": "SoulCores",
@@ -528,26 +548,6 @@
           172.5,
           234.3,
           268.5
-        ]
-      },
-      {
-        "id": "shattered-triskelion",
-        "name": "Shattered Triskelion",
-        "category": "Fragments",
-        "detailsId": "shattered-triskelion",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/damagedkalguurantriskellion.webp",
-        "priceDiv": 0.146,
-        "priceEx": 44.5,
-        "volumeDiv": 95.9,
-        "changePct": 265.4,
-        "sparkline": [
-          32.1,
-          5.3,
-          6.2,
-          -14.8,
-          -25.2,
-          128.2,
-          265.4
         ]
       }
     ],
@@ -678,18 +678,18 @@
         "category": "Runes",
         "detailsId": "aldurs-legacy",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/gamewarpruneunique.webp",
-        "priceDiv": 114.2,
-        "priceEx": 34614,
-        "volumeDiv": 30487,
-        "changePct": 260.1,
+        "priceDiv": 113.3,
+        "priceEx": 34522.5,
+        "volumeDiv": 28853,
+        "changePct": 256.1,
         "sparkline": [
-          38.9,
-          23.7,
-          34.4,
-          83.8,
-          170,
-          244.5,
-          260.1
+          38.4,
+          22,
+          35,
+          88.4,
+          171.3,
+          247.7,
+          256.1
         ]
       },
       {
@@ -1121,17 +1121,17 @@
         "detailsId": "greater-iron-rune",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/enhancerunetier2.webp",
         "priceDiv": 0.008,
-        "priceEx": 2.5,
-        "volumeDiv": 67.9,
-        "changePct": -85.2,
+        "priceEx": 2.6,
+        "volumeDiv": 71,
+        "changePct": -85.5,
         "sparkline": [
-          -20,
-          -51,
-          -71,
-          -79,
-          -78.8,
-          -83.9,
-          -85.2
+          -24.8,
+          -53.5,
+          -72.4,
+          -79.6,
+          -79.5,
+          -84.7,
+          -85.5
         ]
       },
       {
@@ -1300,17 +1300,17 @@
         "category": "Essences",
         "detailsId": "perfect-essence-of-battle",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/attackessenceperfect.webp",
-        "priceDiv": 0.113,
-        "priceEx": 34.1,
-        "volumeDiv": 289.9,
+        "priceDiv": 0.11,
+        "priceEx": 33.5,
+        "volumeDiv": 279.8,
         "changePct": -70.7,
         "sparkline": [
-          2.9,
-          -5.8,
+          6.8,
+          -6.4,
           -45,
-          -61,
-          -58.2,
-          -61.8,
+          -60.5,
+          -57.5,
+          -61.4,
           -70.7
         ]
       },
