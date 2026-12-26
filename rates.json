@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-26T22:56:46.365Z",
+  "updatedAt": "2026-12-26T23:24:22.393Z",
   "intervalMinutes": 30,
   "divineEx": 378,
   "rates": {
@@ -30,7 +30,7 @@
     "quality_mat": 2.17,
     "rune_basic": 20.6,
     "soul_core": 25.4,
-    "essence": 2.68,
+    "essence": 2.5,
     "perfect_essence": 2.98,
     "desecration": 5.61,
     "fracture": 1002,
@@ -48,7 +48,7 @@
     "omen_greater_annul": 240
   },
   "trending": {
-    "totalTracked": 347,
+    "totalTracked": 346,
     "surging": [
       {
         "id": "ancient-potent-liquid-contempt",
@@ -116,18 +116,18 @@
         "category": "Breach",
         "detailsId": "refined-necrotic-catalyst",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystnecrotic.webp",
-        "priceDiv": 0.711,
-        "priceEx": 268.7,
-        "volumeDiv": 458.9,
-        "changePct": 525.7,
+        "priceDiv": 0.619,
+        "priceEx": 233.3,
+        "volumeDiv": 404,
+        "changePct": 471,
         "sparkline": [
-          16,
-          103.6,
-          207.3,
-          343.9,
-          517,
-          380.3,
-          525.7
+          22.2,
+          124.7,
+          224.7,
+          377.9,
+          552.7,
+          397.4,
+          471
         ]
       },
       {
@@ -191,6 +191,26 @@
         ]
       },
       {
+        "id": "perfect-essence-of-grounding",
+        "name": "Perfect Essence of Grounding",
+        "category": "Essences",
+        "detailsId": "perfect-essence-of-grounding",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/lightningresistanceessenceperfect.webp",
+        "priceDiv": 0.02,
+        "priceEx": 7.6,
+        "volumeDiv": 13.8,
+        "changePct": 297.2,
+        "sparkline": [
+          73,
+          120.6,
+          133.5,
+          300.5,
+          302.6,
+          315.4,
+          297.2
+        ]
+      },
+      {
         "id": "omen-of-chaotic-effectiveness",
         "name": "Omen of Chaotic Effectiveness",
         "category": "Ritual",
@@ -251,46 +271,6 @@
         ]
       },
       {
-        "id": "perfect-essence-of-grounding",
-        "name": "Perfect Essence of Grounding",
-        "category": "Essences",
-        "detailsId": "perfect-essence-of-grounding",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/lightningresistanceessenceperfect.webp",
-        "priceDiv": 0.02,
-        "priceEx": 7.5,
-        "volumeDiv": 14.1,
-        "changePct": 251.5,
-        "sparkline": [
-          56.7,
-          104.8,
-          104.6,
-          253,
-          270.6,
-          263.3,
-          251.5
-        ]
-      },
-      {
-        "id": "adaptive-catalyst",
-        "name": "Adaptive Catalyst",
-        "category": "Breach",
-        "detailsId": "adaptive-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystattribute.webp",
-        "priceDiv": 0.033,
-        "priceEx": 12.6,
-        "volumeDiv": 537.7,
-        "changePct": 250.1,
-        "sparkline": [
-          32.5,
-          103.8,
-          221,
-          125.7,
-          407.6,
-          297.5,
-          250.1
-        ]
-      },
-      {
         "id": "guatelitzis-thesis",
         "name": "Guatelitzi's Thesis",
         "category": "SoulCores",
@@ -308,6 +288,26 @@
           254.5,
           263.8,
           239.3
+        ]
+      },
+      {
+        "id": "adaptive-catalyst",
+        "name": "Adaptive Catalyst",
+        "category": "Breach",
+        "detailsId": "adaptive-catalyst",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystattribute.webp",
+        "priceDiv": 0.033,
+        "priceEx": 12.5,
+        "volumeDiv": 516.2,
+        "changePct": 238,
+        "sparkline": [
+          29.2,
+          102,
+          212.4,
+          121.7,
+          394,
+          284.2,
+          238
         ]
       },
       {
@@ -416,18 +416,18 @@
         "category": "Essences",
         "detailsId": "essence-of-horror",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/corruptedessencehorror.webp",
-        "priceDiv": 0.778,
-        "priceEx": 294.2,
-        "volumeDiv": 569.5,
-        "changePct": 199.5,
+        "priceDiv": 0.774,
+        "priceEx": 291.8,
+        "volumeDiv": 548.3,
+        "changePct": 202.7,
         "sparkline": [
-          88.8,
-          155.1,
-          179,
-          179.6,
-          190.7,
-          204.6,
-          199.5
+          100,
+          149.7,
+          186,
+          183.2,
+          195,
+          210.4,
+          202.7
         ]
       },
       {
@@ -436,18 +436,18 @@
         "category": "Breach",
         "detailsId": "flesh-catalyst",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystlife.webp",
-        "priceDiv": 0.035,
-        "priceEx": 13.4,
-        "volumeDiv": 788.4,
-        "changePct": 184.1,
+        "priceDiv": 0.036,
+        "priceEx": 13.5,
+        "volumeDiv": 748.7,
+        "changePct": 196.1,
         "sparkline": [
-          28.5,
-          56.3,
-          122.3,
-          111.9,
-          169.3,
-          224.6,
-          184.1
+          34.6,
+          60.9,
+          131.4,
+          117.3,
+          181,
+          235.2,
+          196.1
         ]
       },
       {
@@ -1080,18 +1080,18 @@
         "category": "Essences",
         "detailsId": "bloodbound-essence",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/bloodboundessence.webp",
-        "priceDiv": 0.261,
+        "priceDiv": 0.262,
         "priceEx": 98.7,
-        "volumeDiv": 4.1,
-        "changePct": -78.8,
+        "volumeDiv": 4.6,
+        "changePct": -81.8,
         "sparkline": [
           0,
           0,
           0,
           0,
           0,
-          -54.3,
-          -78.8
+          -63.8,
+          -81.8
         ]
       },
       {
@@ -1172,46 +1172,6 @@
           -42.9,
           -57.3,
           -62.3
-        ]
-      },
-      {
-        "id": "greater-essence-of-thawing",
-        "name": "Greater Essence of Thawing",
-        "category": "Essences",
-        "detailsId": "greater-essence-of-thawing",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greatercoldresistanceessence.webp",
-        "priceDiv": 0.003,
-        "priceEx": 1.1,
-        "volumeDiv": 2.8,
-        "changePct": -61.5,
-        "sparkline": [
-          -10.7,
-          -23,
-          -29.2,
-          -36.5,
-          -45,
-          -49.1,
-          -61.5
-        ]
-      },
-      {
-        "id": "greater-essence-of-insulation",
-        "name": "Greater Essence of Insulation",
-        "category": "Essences",
-        "detailsId": "greater-essence-of-insulation",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greaterfireresistanceessence.webp",
-        "priceDiv": 0.003,
-        "priceEx": 1.2,
-        "volumeDiv": 3.2,
-        "changePct": -60.7,
-        "sparkline": [
-          -18.2,
-          -25.6,
-          -31.1,
-          -36.2,
-          -45.6,
-          -58.6,
-          -60.7
         ]
       },
       {
@@ -1315,26 +1275,6 @@
         ]
       },
       {
-        "id": "skittering-catalyst",
-        "name": "Skittering Catalyst",
-        "category": "Breach",
-        "detailsId": "skittering-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystspeed.webp",
-        "priceDiv": 0.017,
-        "priceEx": 6.5,
-        "volumeDiv": 81.1,
-        "changePct": -57.1,
-        "sparkline": [
-          -25.2,
-          -28.3,
-          -46.3,
-          -44.7,
-          -45.4,
-          -51,
-          -57.1
-        ]
-      },
-      {
         "id": "greater-essence-of-grounding",
         "name": "Greater Essence of Grounding",
         "category": "Essences",
@@ -1342,16 +1282,76 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greaterlightningresistanceessence.webp",
         "priceDiv": 0.003,
         "priceEx": 1.3,
-        "volumeDiv": 3,
-        "changePct": -56.3,
+        "volumeDiv": 3.1,
+        "changePct": -57.4,
         "sparkline": [
-          -13.2,
-          -22.4,
-          -32.6,
+          -13.9,
+          -23.5,
+          -32.5,
           -41.2,
-          -46.2,
-          -49.2,
-          -56.3
+          -46.4,
+          -49.9,
+          -57.4
+        ]
+      },
+      {
+        "id": "greater-essence-of-thawing",
+        "name": "Greater Essence of Thawing",
+        "category": "Essences",
+        "detailsId": "greater-essence-of-thawing",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/greatercoldresistanceessence.webp",
+        "priceDiv": 0.003,
+        "priceEx": 1.2,
+        "volumeDiv": 2.9,
+        "changePct": -56.6,
+        "sparkline": [
+          -4.7,
+          -18.8,
+          -24.7,
+          -32.4,
+          -42.1,
+          -46.6,
+          -56.6
+        ]
+      },
+      {
+        "id": "omen-of-the-hunt",
+        "name": "Omen of the Hunt",
+        "category": "Ritual",
+        "detailsId": "omen-of-the-hunt",
+        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens4green.webp",
+        "priceDiv": 3.97,
+        "priceEx": 1500.7,
+        "volumeDiv": 241,
+        "changePct": -55.9,
+        "sparkline": [
+          0,
+          -44.4,
+          33.3,
+          66.7,
+          100.8,
+          19.7,
+          -55.9
+        ]
+      },
+      {
+        "id": "omen-of-the-liege",
+        "name": "Omen of the Liege",
+        "category": "Ritual",
+        "detailsId": "omen-of-the-liege",
+        "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssguarenteedlichtypemod2.webp",
+        "priceDiv": 0.002,
+        "priceEx": 0.6,
+        "volumeDiv": 2,
+        "changePct": -55.6,
+        "sparkline": [
+          -4.7,
+          -14,
+          -27,
+          -17.3,
+          -41,
+          -46.9,
+          -55.6
         ]
       }
     ]
