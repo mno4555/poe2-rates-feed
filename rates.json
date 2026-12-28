@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-28T10:44:26.221Z",
+  "updatedAt": "2026-12-28T11:38:42.522Z",
   "intervalMinutes": 30,
   "divineEx": 346.3,
   "rates": {
@@ -733,6 +733,26 @@
         ]
       },
       {
+        "id": "perfect-flux",
+        "name": "Perfect Flux",
+        "category": "Expedition",
+        "detailsId": "perfect-flux",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
+        "priceDiv": 32.94,
+        "priceEx": 11364.3,
+        "volumeDiv": 19666,
+        "changePct": 86.4,
+        "sparkline": [
+          27.7,
+          27.1,
+          38.2,
+          49.9,
+          49.6,
+          55.4,
+          86.4
+        ]
+      },
+      {
         "id": "perfect-exalted-orb",
         "name": "Perfect Exalted Orb",
         "category": "Currency",
@@ -750,26 +770,6 @@
           -10,
           -3.1,
           6.8
-        ]
-      },
-      {
-        "id": "perfect-flux",
-        "name": "Perfect Flux",
-        "category": "Expedition",
-        "detailsId": "perfect-flux",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
-        "priceDiv": 33.07,
-        "priceEx": 11452.1,
-        "volumeDiv": 18653,
-        "changePct": 87.3,
-        "sparkline": [
-          26.7,
-          27.8,
-          37.4,
-          49.7,
-          49.6,
-          55.2,
-          87.3
         ]
       },
       {
@@ -1220,18 +1220,18 @@
         "category": "Expedition",
         "detailsId": "expedition-logbook",
         "image": "https://assets.poe.ninja/poe2/items/expedition2logbooks/expeditionlogbook5.webp",
-        "priceDiv": 0.058,
-        "priceEx": 20.1,
-        "volumeDiv": 435.5,
-        "changePct": -60.7,
+        "priceDiv": 0.06,
+        "priceEx": 20.6,
+        "volumeDiv": 459.9,
+        "changePct": -60.6,
         "sparkline": [
-          -14.9,
-          -13.8,
-          -21.4,
-          -40.9,
-          -46.3,
-          -48.5,
-          -60.7
+          -15.7,
+          -14.6,
+          -23,
+          -41.7,
+          -46.8,
+          -49.3,
+          -60.6
         ]
       },
       {
