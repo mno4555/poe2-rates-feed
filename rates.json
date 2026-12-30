@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2026-12-30T15:39:25.811Z",
+  "updatedAt": "2026-12-30T16:37:03.809Z",
   "intervalMinutes": 30,
   "divineEx": 346.1,
   "rates": {
@@ -28,27 +28,27 @@
     "vaal": 3.63,
     "artificer": 1.02,
     "quality_mat": 1.72,
-    "rune_basic": 38.4,
+    "rune_basic": 30,
     "soul_core": 41.3,
     "essence": 2.66,
     "perfect_essence": 4.4,
-    "desecration": 3.51,
+    "desecration": 4.87,
     "fracture": 1284,
     "runeforge": 34.6,
-    "omen_sinistral_exalt": 20.7,
-    "omen_dextral_exalt": 9.19,
-    "omen_greater_exalt": 4.4,
-    "omen_sinistral_crystallisation": 64.2,
-    "omen_dextral_crystallisation": 119.7,
-    "omen_sinistral_erasure": 3025,
-    "omen_dextral_erasure": 2790,
-    "omen_whittling": 2617,
-    "omen_sinistral_annul": 3509,
-    "omen_dextral_annul": 3208,
+    "omen_sinistral_exalt": 20.2,
+    "omen_dextral_exalt": 9.23,
+    "omen_greater_exalt": 4.31,
+    "omen_sinistral_crystallisation": 62.2,
+    "omen_dextral_crystallisation": 117.7,
+    "omen_sinistral_erasure": 3018,
+    "omen_dextral_erasure": 2796,
+    "omen_whittling": 2625,
+    "omen_sinistral_annul": 3463,
+    "omen_dextral_annul": 3181,
     "omen_greater_annul": 240
   },
   "trending": {
-    "totalTracked": 337,
+    "totalTracked": 339,
     "surging": [
       {
         "id": "ancient-potent-liquid-contempt",
@@ -56,18 +56,18 @@
         "category": "Delirium",
         "detailsId": "ancient-potent-liquid-contempt",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timelessuniquebeastemotion.webp",
-        "priceDiv": 2.34,
-        "priceEx": 809.9,
-        "volumeDiv": 824.2,
-        "changePct": 890.7,
+        "priceDiv": 2.33,
+        "priceEx": 810.1,
+        "volumeDiv": 933.2,
+        "changePct": 728.7,
         "sparkline": [
-          421.2,
-          232.1,
-          366.5,
-          407.7,
-          769.6,
-          832.2,
-          890.7
+          332.5,
+          163.2,
+          282.4,
+          318.7,
+          622.9,
+          663.2,
+          728.7
         ]
       },
       {
@@ -96,18 +96,38 @@
         "category": "Ritual",
         "detailsId": "omen-of-the-hunt",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens4green.webp",
-        "priceDiv": 61.9,
-        "priceEx": 21423.6,
-        "volumeDiv": 1186,
-        "changePct": 312.6,
+        "priceDiv": 62.76,
+        "priceEx": 21821.7,
+        "volumeDiv": 1245,
+        "changePct": 318.4,
         "sparkline": [
-          26,
-          -8.8,
-          -66,
-          5.2,
-          66.6,
-          136.6,
-          312.6
+          27.5,
+          -9.7,
+          -64.8,
+          12.5,
+          62.9,
+          143.1,
+          318.4
+        ]
+      },
+      {
+        "id": "refined-necrotic-catalyst",
+        "name": "Refined Necrotic Catalyst",
+        "category": "Breach",
+        "detailsId": "refined-necrotic-catalyst",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystnecrotic.webp",
+        "priceDiv": 1.88,
+        "priceEx": 650.7,
+        "volumeDiv": 2113,
+        "changePct": 229.1,
+        "sparkline": [
+          38.1,
+          40.5,
+          27.8,
+          90.2,
+          173.6,
+          234.8,
+          229.1
         ]
       },
       {
@@ -131,43 +151,23 @@
         ]
       },
       {
-        "id": "refined-necrotic-catalyst",
-        "name": "Refined Necrotic Catalyst",
-        "category": "Breach",
-        "detailsId": "refined-necrotic-catalyst",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystnecrotic.webp",
-        "priceDiv": 1.86,
-        "priceEx": 642.6,
-        "volumeDiv": 1960,
-        "changePct": 186.5,
-        "sparkline": [
-          21.1,
-          23.3,
-          11.8,
-          64.1,
-          139,
-          193.1,
-          186.5
-        ]
-      },
-      {
         "id": "emergent-protection",
         "name": "Emergent Protection",
         "category": "Runes",
         "detailsId": "emergent-protection",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/expeditionvalorancientaugment.webp",
-        "priceDiv": 17.73,
-        "priceEx": 6125.7,
-        "volumeDiv": 1749,
-        "changePct": 167.2,
+        "priceDiv": 17.63,
+        "priceEx": 6101.7,
+        "volumeDiv": 1916,
+        "changePct": 164.8,
         "sparkline": [
           68.6,
-          61.1,
-          27.7,
-          48.7,
-          77.3,
-          76.2,
-          167.2
+          61.3,
+          27.6,
+          50,
+          76.4,
+          77.4,
+          164.8
         ]
       },
       {
@@ -177,77 +177,17 @@
         "detailsId": "aldurs-legacy",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/gamewarpruneunique.webp",
         "priceDiv": 250.4,
-        "priceEx": 86513.2,
-        "volumeDiv": 53378,
-        "changePct": 152.6,
+        "priceEx": 86663.4,
+        "volumeDiv": 56163,
+        "changePct": 152.5,
         "sparkline": [
-          24.2,
-          52.8,
-          51,
-          60.9,
-          117.8,
-          119.8,
-          152.6
-        ]
-      },
-      {
-        "id": "omen-of-dextral-annulment",
-        "name": "Omen of Dextral Annulment",
-        "category": "Ritual",
-        "detailsId": "omen-of-dextral-annulment",
-        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3purple.webp",
-        "priceDiv": 9.27,
-        "priceEx": 3208.3,
-        "volumeDiv": 24978,
-        "changePct": 118.4,
-        "sparkline": [
-          17.5,
-          6.4,
-          11.5,
-          27.3,
-          49.8,
-          70.4,
-          118.4
-        ]
-      },
-      {
-        "id": "gnawed-rib",
-        "name": "Gnawed Rib",
-        "category": "Abyss",
-        "detailsId": "gnawed-rib",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/gnawedribs.webp",
-        "priceDiv": 0.035,
-        "priceEx": 12.1,
-        "volumeDiv": 10.1,
-        "changePct": 118,
-        "sparkline": [
-          10,
-          -4.9,
-          -20,
-          -22.3,
-          55.6,
-          112.6,
-          118
-        ]
-      },
-      {
-        "id": "omen-of-secret-compartments",
-        "name": "Omen of Secret Compartments",
-        "category": "Ritual",
-        "detailsId": "omen-of-secret-compartments",
-        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens4dark.webp",
-        "priceDiv": 39.83,
-        "priceEx": 13785.2,
-        "volumeDiv": 537.7,
-        "changePct": 109.6,
-        "sparkline": [
-          -8.4,
-          -52.1,
-          -86.3,
-          -63.1,
-          -44.7,
-          -10.4,
-          109.6
+          25.6,
+          53.3,
+          50.7,
+          63.5,
+          119.3,
+          119.1,
+          152.5
         ]
       },
       {
@@ -256,18 +196,98 @@
         "category": "Ritual",
         "detailsId": "omen-of-chaotic-rarity",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonchaosmapitemrarity.webp",
-        "priceDiv": 68,
-        "priceEx": 23534.8,
-        "volumeDiv": 11.3,
-        "changePct": 107.6,
+        "priceDiv": 82.5,
+        "priceEx": 28685.3,
+        "volumeDiv": 27.5,
+        "changePct": 131.7,
         "sparkline": [
-          13.3,
+          7.3,
+          -0.3,
+          -2.8,
+          42.2,
+          57.1,
+          86.2,
+          131.7
+        ]
+      },
+      {
+        "id": "omen-of-secret-compartments",
+        "name": "Omen of Secret Compartments",
+        "category": "Ritual",
+        "detailsId": "omen-of-secret-compartments",
+        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens4dark.webp",
+        "priceDiv": 42.28,
+        "priceEx": 14700.8,
+        "volumeDiv": 521.5,
+        "changePct": 122.6,
+        "sparkline": [
+          -8.8,
+          -54.6,
+          -86.8,
+          -61.4,
+          -45.1,
+          -7.2,
+          122.6
+        ]
+      },
+      {
+        "id": "omen-of-dextral-annulment",
+        "name": "Omen of Dextral Annulment",
+        "category": "Ritual",
+        "detailsId": "omen-of-dextral-annulment",
+        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3purple.webp",
+        "priceDiv": 9.15,
+        "priceEx": 3181.5,
+        "volumeDiv": 26201,
+        "changePct": 113.3,
+        "sparkline": [
+          16.1,
+          5,
           10.4,
-          0.2,
-          70.1,
-          76.8,
-          97.8,
-          107.6
+          28.1,
+          48.4,
+          69.7,
+          113.3
+        ]
+      },
+      {
+        "id": "gnawed-rib",
+        "name": "Gnawed Rib",
+        "category": "Abyss",
+        "detailsId": "gnawed-rib",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/gnawedribs.webp",
+        "priceDiv": 0.033,
+        "priceEx": 11.5,
+        "volumeDiv": 10,
+        "changePct": 111.6,
+        "sparkline": [
+          11.6,
+          -2.9,
+          -19.5,
+          -20.7,
+          61.2,
+          127.1,
+          111.6
+        ]
+      },
+      {
+        "id": "omen-of-whittling",
+        "name": "Omen of Whittling",
+        "category": "Ritual",
+        "detailsId": "omen-of-whittling",
+        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens1dark.webp",
+        "priceDiv": 7.55,
+        "priceEx": 2625.1,
+        "volumeDiv": 131721,
+        "changePct": 110.4,
+        "sparkline": [
+          10,
+          7.1,
+          6.1,
+          32.4,
+          54.4,
+          67.1,
+          110.4
         ]
       },
       {
@@ -291,43 +311,23 @@
         ]
       },
       {
-        "id": "omen-of-whittling",
-        "name": "Omen of Whittling",
-        "category": "Ritual",
-        "detailsId": "omen-of-whittling",
-        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens1dark.webp",
-        "priceDiv": 7.56,
-        "priceEx": 2616.5,
-        "volumeDiv": 123646,
-        "changePct": 105.3,
+        "id": "refined-skittering-catalyst",
+        "name": "Refined Skittering Catalyst",
+        "category": "Breach",
+        "detailsId": "refined-skittering-catalyst",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystspeed.webp",
+        "priceDiv": 0.133,
+        "priceEx": 46.1,
+        "volumeDiv": 23.1,
+        "changePct": 95.2,
         "sparkline": [
-          7.1,
-          4.8,
-          3.1,
-          27.8,
-          49.5,
-          62.7,
-          105.3
-        ]
-      },
-      {
-        "id": "omen-of-sinistral-annulment",
-        "name": "Omen of Sinistral Annulment",
-        "category": "Ritual",
-        "detailsId": "omen-of-sinistral-annulment",
-        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens2purple.webp",
-        "priceDiv": 10.14,
-        "priceEx": 3509.5,
-        "volumeDiv": 26429,
-        "changePct": 89.9,
-        "sparkline": [
-          21.5,
-          -3.3,
-          4.4,
-          26.9,
-          39,
-          55.3,
-          89.9
+          135,
+          72.1,
+          0.5,
+          41.7,
+          124.1,
+          91.9,
+          95.2
         ]
       },
       {
@@ -348,6 +348,26 @@
           76.1,
           81.2,
           89.9
+        ]
+      },
+      {
+        "id": "omen-of-sinistral-annulment",
+        "name": "Omen of Sinistral Annulment",
+        "category": "Ritual",
+        "detailsId": "omen-of-sinistral-annulment",
+        "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens2purple.webp",
+        "priceDiv": 9.96,
+        "priceEx": 3463.1,
+        "volumeDiv": 27341,
+        "changePct": 88.8,
+        "sparkline": [
+          22.4,
+          -2.9,
+          6.5,
+          29,
+          41,
+          58.2,
+          88.8
         ]
       },
       {
@@ -376,38 +396,58 @@
         "category": "Ritual",
         "detailsId": "omen-of-dextral-erasure",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3dark.webp",
-        "priceDiv": 8.06,
-        "priceEx": 2789.6,
-        "volumeDiv": 23901,
-        "changePct": 87.9,
+        "priceDiv": 8.04,
+        "priceEx": 2795.5,
+        "volumeDiv": 25932,
+        "changePct": 86.7,
         "sparkline": [
-          8.5,
-          4,
-          5.3,
-          25.1,
-          40.1,
-          54,
-          87.9
+          8.1,
+          3.3,
+          5.2,
+          25.7,
+          39.9,
+          53.9,
+          86.7
         ]
       },
       {
-        "id": "rune-of-the-hunt",
-        "name": "Rune of the Hunt",
+        "id": "rune-of-acrobatics",
+        "name": "Rune of Liberation",
         "category": "Runes",
-        "detailsId": "rune-of-the-hunt",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune2.webp",
-        "priceDiv": 0.058,
-        "priceEx": 20,
-        "volumeDiv": 8.5,
-        "changePct": 84,
+        "detailsId": "rune-of-liberation",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune3.webp",
+        "priceDiv": 0.06,
+        "priceEx": 20.8,
+        "volumeDiv": 10.5,
+        "changePct": 85.3,
         "sparkline": [
-          33.5,
-          26.9,
-          31.1,
-          35.2,
-          34.1,
-          48.6,
-          84
+          31.6,
+          23.5,
+          37,
+          46.8,
+          53.7,
+          58.4,
+          85.3
+        ]
+      },
+      {
+        "id": "warding-rune-of-heart",
+        "name": "Warding Rune of Heart",
+        "category": "Runes",
+        "detailsId": "warding-rune-of-heart",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/runicward14.webp",
+        "priceDiv": 0.028,
+        "priceEx": 9.7,
+        "volumeDiv": 3.4,
+        "changePct": 83.2,
+        "sparkline": [
+          41.9,
+          30.9,
+          44,
+          15.2,
+          36.8,
+          47.4,
+          83.2
         ]
       },
       {
@@ -431,23 +471,23 @@
         ]
       },
       {
-        "id": "rune-of-acrobatics",
-        "name": "Rune of Liberation",
+        "id": "rune-of-the-hunt",
+        "name": "Rune of the Hunt",
         "category": "Runes",
-        "detailsId": "rune-of-liberation",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune3.webp",
-        "priceDiv": 0.061,
-        "priceEx": 21,
-        "volumeDiv": 9.8,
-        "changePct": 80.6,
+        "detailsId": "rune-of-the-hunt",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/earlymythicrune2.webp",
+        "priceDiv": 0.054,
+        "priceEx": 18.8,
+        "volumeDiv": 8.7,
+        "changePct": 81.9,
         "sparkline": [
-          24.3,
-          22.9,
-          30.4,
-          42,
-          48.9,
-          50,
-          80.6
+          41.3,
+          33.8,
+          37.1,
+          39.1,
+          42.3,
+          57.1,
+          81.9
         ]
       },
       {
@@ -476,38 +516,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-light",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonannulremoveabyssmod.webp",
-        "priceDiv": 23.51,
-        "priceEx": 8136.8,
-        "volumeDiv": 114910,
-        "changePct": 77.2,
+        "priceDiv": 23.37,
+        "priceEx": 8125.7,
+        "volumeDiv": 120691,
+        "changePct": 78.7,
         "sparkline": [
-          5.1,
-          4.4,
-          10.3,
-          29.7,
-          40.2,
+          7,
+          5.6,
+          12.3,
+          32.8,
           42.2,
-          77.2
-        ]
-      },
-      {
-        "id": "ancient-rune-of-witchcraft",
-        "name": "Ancient Rune of Witchcraft",
-        "category": "Runes",
-        "detailsId": "ancient-rune-of-witchcraft",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/endgamerune9.webp",
-        "priceDiv": 0.018,
-        "priceEx": 6.3,
-        "volumeDiv": 2.1,
-        "changePct": 71.5,
-        "sparkline": [
-          127.8,
-          68.9,
-          36.6,
-          49.2,
-          70,
-          99.6,
-          71.5
+          44.8,
+          78.7
         ]
       },
       {
@@ -528,26 +548,6 @@
           34.7,
           48.5,
           71.5
-        ]
-      },
-      {
-        "id": "the-trialmasters-reliquary-key",
-        "name": "The Trialmaster's Reliquary Key",
-        "category": "Fragments",
-        "detailsId": "the-trialmasters-reliquary-key",
-        "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyultimatum.webp",
-        "priceDiv": 20.8,
-        "priceEx": 7198.9,
-        "volumeDiv": 152.5,
-        "changePct": 71,
-        "sparkline": [
-          -19.8,
-          -23.1,
-          -10.6,
-          10.3,
-          5,
-          24.8,
-          71
         ]
       }
     ],
@@ -638,18 +638,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-whittling",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens1dark.webp",
-        "priceDiv": 7.56,
-        "priceEx": 2616.5,
-        "volumeDiv": 123646,
-        "changePct": 105.3,
+        "priceDiv": 7.55,
+        "priceEx": 2625.1,
+        "volumeDiv": 131721,
+        "changePct": 110.4,
         "sparkline": [
+          10,
           7.1,
-          4.8,
-          3.1,
-          27.8,
-          49.5,
-          62.7,
-          105.3
+          6.1,
+          32.4,
+          54.4,
+          67.1,
+          110.4
         ]
       },
       {
@@ -658,18 +658,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-light",
         "image": "https://assets.poe.ninja/poe2/items/omen/omenonannulremoveabyssmod.webp",
-        "priceDiv": 23.51,
-        "priceEx": 8136.8,
-        "volumeDiv": 114910,
-        "changePct": 77.2,
+        "priceDiv": 23.37,
+        "priceEx": 8125.7,
+        "volumeDiv": 120691,
+        "changePct": 78.7,
         "sparkline": [
-          5.1,
-          4.4,
-          10.3,
-          29.7,
-          40.2,
+          7,
+          5.6,
+          12.3,
+          32.8,
           42.2,
-          77.2
+          44.8,
+          78.7
         ]
       },
       {
@@ -679,17 +679,17 @@
         "detailsId": "aldurs-legacy",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/gamewarpruneunique.webp",
         "priceDiv": 250.4,
-        "priceEx": 86513.2,
-        "volumeDiv": 53378,
-        "changePct": 152.6,
+        "priceEx": 86663.4,
+        "volumeDiv": 56163,
+        "changePct": 152.5,
         "sparkline": [
-          24.2,
-          52.8,
-          51,
-          60.9,
-          117.8,
-          119.8,
-          152.6
+          25.6,
+          53.3,
+          50.7,
+          63.5,
+          119.3,
+          119.1,
+          152.5
         ]
       },
       {
@@ -733,43 +733,43 @@
         ]
       },
       {
-        "id": "omen-of-abyssal-echoes",
-        "name": "Omen of Abyssal Echoes",
-        "category": "Ritual",
-        "detailsId": "omen-of-abyssal-echoes",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssrerolloptions.webp",
-        "priceDiv": 3.48,
-        "priceEx": 1204.4,
-        "volumeDiv": 31657,
-        "changePct": 47.1,
-        "sparkline": [
-          2.9,
-          2.7,
-          -2.5,
-          -17.3,
-          -5.9,
-          11.8,
-          47.1
-        ]
-      },
-      {
         "id": "perfect-flux",
         "name": "Perfect Flux",
         "category": "Expedition",
         "detailsId": "perfect-flux",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
-        "priceDiv": 33.28,
-        "priceEx": 11518.2,
-        "volumeDiv": 31211,
-        "changePct": 60.8,
+        "priceDiv": 33.72,
+        "priceEx": 11724.4,
+        "volumeDiv": 34114,
+        "changePct": 66.6,
         "sparkline": [
-          22.3,
-          28.2,
-          27.9,
-          33.9,
-          52.7,
-          47.6,
-          60.8
+          25.6,
+          31.1,
+          31.2,
+          37.1,
+          56.7,
+          50.3,
+          66.6
+        ]
+      },
+      {
+        "id": "omen-of-abyssal-echoes",
+        "name": "Omen of Abyssal Echoes",
+        "category": "Ritual",
+        "detailsId": "omen-of-abyssal-echoes",
+        "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssrerolloptions.webp",
+        "priceDiv": 3.45,
+        "priceEx": 1199.6,
+        "volumeDiv": 33991,
+        "changePct": 49.1,
+        "sparkline": [
+          5.2,
+          4.8,
+          -1.1,
+          -14.9,
+          -3.8,
+          15.1,
+          49.1
         ]
       },
       {
@@ -818,18 +818,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-sinistral-erasure",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens2dark.webp",
-        "priceDiv": 8.74,
-        "priceEx": 3024.9,
-        "volumeDiv": 27146,
-        "changePct": 59.9,
+        "priceDiv": 8.68,
+        "priceEx": 3018,
+        "volumeDiv": 27825,
+        "changePct": 61.3,
         "sparkline": [
-          14,
-          -6,
-          -7,
-          18.3,
-          29.5,
-          29.2,
-          59.9
+          15.5,
+          -5.1,
+          -4.9,
+          21.3,
+          31.5,
+          31.8,
+          61.3
         ]
       },
       {
@@ -838,18 +838,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-sinistral-annulment",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens2purple.webp",
-        "priceDiv": 10.14,
-        "priceEx": 3509.5,
-        "volumeDiv": 26429,
-        "changePct": 89.9,
+        "priceDiv": 9.96,
+        "priceEx": 3463.1,
+        "volumeDiv": 27341,
+        "changePct": 88.8,
         "sparkline": [
-          21.5,
-          -3.3,
-          4.4,
-          26.9,
-          39,
-          55.3,
-          89.9
+          22.4,
+          -2.9,
+          6.5,
+          29,
+          41,
+          58.2,
+          88.8
         ]
       },
       {
@@ -858,18 +858,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-dextral-annulment",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3purple.webp",
-        "priceDiv": 9.27,
-        "priceEx": 3208.3,
-        "volumeDiv": 24978,
-        "changePct": 118.4,
+        "priceDiv": 9.15,
+        "priceEx": 3181.5,
+        "volumeDiv": 26201,
+        "changePct": 113.3,
         "sparkline": [
-          17.5,
-          6.4,
-          11.5,
-          27.3,
-          49.8,
-          70.4,
-          118.4
+          16.1,
+          5,
+          10.4,
+          28.1,
+          48.4,
+          69.7,
+          113.3
         ]
       },
       {
@@ -878,18 +878,18 @@
         "category": "Ritual",
         "detailsId": "omen-of-dextral-erasure",
         "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3dark.webp",
-        "priceDiv": 8.06,
-        "priceEx": 2789.6,
-        "volumeDiv": 23901,
-        "changePct": 87.9,
+        "priceDiv": 8.04,
+        "priceEx": 2795.5,
+        "volumeDiv": 25932,
+        "changePct": 86.7,
         "sparkline": [
-          8.5,
-          4,
-          5.3,
-          25.1,
-          40.1,
-          54,
-          87.9
+          8.1,
+          3.3,
+          5.2,
+          25.7,
+          39.9,
+          53.9,
+          86.7
         ]
       },
       {
@@ -898,18 +898,18 @@
         "category": "Abyss",
         "detailsId": "ancient-jawbone",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/ancientjawbone.webp",
-        "priceDiv": 7.68,
-        "priceEx": 2658,
-        "volumeDiv": 22943,
-        "changePct": 11.6,
+        "priceDiv": 7.62,
+        "priceEx": 2649.5,
+        "volumeDiv": 24366,
+        "changePct": 15.7,
         "sparkline": [
-          -10.8,
-          -8.3,
-          -17.1,
-          -15,
-          -1.9,
-          9.2,
-          11.6
+          -6.6,
+          -4.6,
+          -13.5,
+          -11,
+          3.1,
+          14.8,
+          15.7
         ]
       },
       {
@@ -1080,18 +1080,18 @@
         "category": "Abyss",
         "detailsId": "preserved-collarbone",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedcalvicle.webp",
-        "priceDiv": 0.082,
-        "priceEx": 28.3,
-        "volumeDiv": 841,
-        "changePct": -82.6,
+        "priceDiv": 0.078,
+        "priceEx": 27.2,
+        "volumeDiv": 809,
+        "changePct": -82.7,
         "sparkline": [
-          -18.2,
-          -17.1,
+          -16.6,
+          -17.5,
           -44.5,
-          -52.4,
-          -62.3,
-          -76.7,
-          -82.6
+          -52,
+          -62.2,
+          -76.9,
+          -82.7
         ]
       },
       {
@@ -1135,23 +1135,63 @@
         ]
       },
       {
+        "id": "diluted-liquid-guilt",
+        "name": "Diluted Liquid Guilt",
+        "category": "Delirium",
+        "detailsId": "diluted-liquid-guilt",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/diluteddistilledguilt.webp",
+        "priceDiv": 0.001,
+        "priceEx": 0.5,
+        "volumeDiv": 2.4,
+        "changePct": -73.6,
+        "sparkline": [
+          -45.6,
+          -53,
+          -54.1,
+          -48.5,
+          -56.7,
+          -64,
+          -73.6
+        ]
+      },
+      {
+        "id": "expedition-logbook",
+        "name": "Expedition Logbook",
+        "category": "Expedition",
+        "detailsId": "expedition-logbook",
+        "image": "https://assets.poe.ninja/poe2/items/expedition2logbooks/expeditionlogbook5.webp",
+        "priceDiv": 0.051,
+        "priceEx": 17.8,
+        "volumeDiv": 477.7,
+        "changePct": -72.4,
+        "sparkline": [
+          -10,
+          -32.7,
+          -35.6,
+          -41.6,
+          -61.7,
+          -70.1,
+          -72.4
+        ]
+      },
+      {
         "id": "kurgals-gaze",
         "name": "Kurgal's Gaze",
         "category": "Abyss",
         "detailsId": "kurgals-gaze",
         "image": "https://assets.poe.ninja/poe2/items/soulcore/kurgalsgaze.webp",
         "priceDiv": 0.587,
-        "priceEx": 203.3,
-        "volumeDiv": 20.3,
-        "changePct": -73.9,
+        "priceEx": 204.1,
+        "volumeDiv": 21.3,
+        "changePct": -72.3,
         "sparkline": [
-          -25.7,
-          -40.5,
-          -47.9,
-          -54.5,
-          -55.7,
-          -67.4,
-          -73.9
+          -23.6,
+          -38.8,
+          -46.5,
+          -52.4,
+          -54.4,
+          -66.6,
+          -72.3
         ]
       },
       {
@@ -1175,46 +1215,6 @@
         ]
       },
       {
-        "id": "potent-liquid-melancholy",
-        "name": "Potent Liquid Melancholy",
-        "category": "Delirium",
-        "detailsId": "potent-liquid-melancholy",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/uniquehumansemotion.webp",
-        "priceDiv": 0.025,
-        "priceEx": 8.7,
-        "volumeDiv": 24.9,
-        "changePct": -72.1,
-        "sparkline": [
-          -1.8,
-          -31.5,
-          -27.9,
-          -42.6,
-          -48.3,
-          -59.5,
-          -72.1
-        ]
-      },
-      {
-        "id": "expedition-logbook",
-        "name": "Expedition Logbook",
-        "category": "Expedition",
-        "detailsId": "expedition-logbook",
-        "image": "https://assets.poe.ninja/poe2/items/expedition2logbooks/expeditionlogbook5.webp",
-        "priceDiv": 0.053,
-        "priceEx": 18.4,
-        "volumeDiv": 466.7,
-        "changePct": -72,
-        "sparkline": [
-          -9.5,
-          -31.9,
-          -35.5,
-          -40.7,
-          -61.3,
-          -70,
-          -72
-        ]
-      },
-      {
         "id": "greater-exalted-orb",
         "name": "Greater Exalted Orb",
         "category": "Currency",
@@ -1235,23 +1235,63 @@
         ]
       },
       {
-        "id": "diluted-liquid-guilt",
-        "name": "Diluted Liquid Guilt",
-        "category": "Delirium",
-        "detailsId": "diluted-liquid-guilt",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/diluteddistilledguilt.webp",
-        "priceDiv": 0.001,
-        "priceEx": 0.5,
-        "volumeDiv": 2.3,
-        "changePct": -68.6,
+        "id": "voranas-carnage",
+        "name": "Vorana's Carnage",
+        "category": "Runes",
+        "detailsId": "voranas-carnage",
+        "image": "https://assets.poe.ninja/poe2/items/soulcore/gamewarprunephysical.webp",
+        "priceDiv": 0.17,
+        "priceEx": 58.8,
+        "volumeDiv": 13.4,
+        "changePct": -70.8,
         "sparkline": [
-          -33.7,
-          -42.9,
-          -43.5,
+          -6.8,
+          -19.6,
+          -40.3,
+          -42.5,
+          -52.8,
+          -61.5,
+          -70.8
+        ]
+      },
+      {
+        "id": "preserved-rib",
+        "name": "Preserved Rib",
+        "category": "Abyss",
+        "detailsId": "preserved-rib",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedribs.webp",
+        "priceDiv": 0.014,
+        "priceEx": 4.9,
+        "volumeDiv": 116.4,
+        "changePct": -70.4,
+        "sparkline": [
+          1.3,
+          -31.5,
+          -41.8,
+          -46.6,
+          -50.3,
+          -60.4,
+          -70.4
+        ]
+      },
+      {
+        "id": "potent-liquid-melancholy",
+        "name": "Potent Liquid Melancholy",
+        "category": "Delirium",
+        "detailsId": "potent-liquid-melancholy",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/uniquehumansemotion.webp",
+        "priceDiv": 0.025,
+        "priceEx": 8.6,
+        "volumeDiv": 25.8,
+        "changePct": -69.4,
+        "sparkline": [
+          4.8,
+          -27.2,
+          -20.8,
           -38.1,
-          -46.7,
-          -55.3,
-          -68.6
+          -44.2,
+          -56.5,
+          -69.4
         ]
       },
       {
@@ -1262,16 +1302,36 @@
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/distilledenvy.webp",
         "priceDiv": 0.013,
         "priceEx": 4.5,
-        "volumeDiv": 33.2,
-        "changePct": -68.4,
+        "volumeDiv": 35.9,
+        "changePct": -67.2,
         "sparkline": [
-          5.9,
-          -4.7,
-          -17.8,
-          -33.2,
-          -55.6,
+          6.2,
+          -5,
+          -18.2,
+          -33.6,
+          -55.2,
           -63,
-          -68.4
+          -67.2
+        ]
+      },
+      {
+        "id": "ancient-potent-liquid-ferocity",
+        "name": "Ancient Potent Liquid Ferocity",
+        "category": "Delirium",
+        "detailsId": "ancient-potent-liquid-ferocity",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/timlessuniqueconstructsemotion.webp",
+        "priceDiv": 0.05,
+        "priceEx": 17.5,
+        "volumeDiv": 2.3,
+        "changePct": -67.1,
+        "sparkline": [
+          -28.2,
+          -34.6,
+          -31.9,
+          -4.2,
+          -2.6,
+          -32.5,
+          -67.1
         ]
       },
       {
@@ -1280,78 +1340,18 @@
         "category": "Delirium",
         "detailsId": "liquid-despair",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/distilleddespair.webp",
-        "priceDiv": 0.131,
-        "priceEx": 45.2,
-        "volumeDiv": 361,
-        "changePct": -68,
+        "priceDiv": 0.132,
+        "priceEx": 45.9,
+        "volumeDiv": 449.4,
+        "changePct": -66.8,
         "sparkline": [
-          8,
-          -3.6,
-          -18.5,
-          -33.4,
-          -53.2,
-          -58.9,
-          -68
-        ]
-      },
-      {
-        "id": "countess-seskes-rune-of-archery",
-        "name": "Countess Seske's Rune of Archery",
-        "category": "Runes",
-        "detailsId": "countess-seskes-rune-of-archery",
-        "image": "https://assets.poe.ninja/poe2/items/soulcore/newrune14.webp",
-        "priceDiv": 0.064,
-        "priceEx": 22,
-        "volumeDiv": 13.9,
-        "changePct": -67.5,
-        "sparkline": [
-          -19.1,
-          -37.7,
-          -45.4,
-          -44.3,
-          -46.4,
-          -50,
-          -67.5
-        ]
-      },
-      {
-        "id": "omen-of-the-ancients",
-        "name": "Omen of the Ancients",
-        "category": "Ritual",
-        "detailsId": "omen-of-the-ancients",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonchanceancientorb.webp",
-        "priceDiv": 0.025,
-        "priceEx": 8.8,
-        "volumeDiv": 118,
-        "changePct": -67.2,
-        "sparkline": [
-          -32.1,
-          -56,
-          -52.4,
-          -43.4,
-          -45,
-          -55.5,
-          -67.2
-        ]
-      },
-      {
-        "id": "omen-of-putrefaction",
-        "name": "Omen of Putrefaction",
-        "category": "Ritual",
-        "detailsId": "omen-of-putrefaction",
-        "image": "https://assets.poe.ninja/poe2/items/omen/omenonabyssveilallandcorrupt.webp",
-        "priceDiv": 0.026,
-        "priceEx": 8.9,
-        "volumeDiv": 51.8,
-        "changePct": -66.7,
-        "sparkline": [
+          7.7,
           -3.5,
-          -24.4,
-          -28.8,
-          -36,
-          -43.6,
-          -62.4,
-          -66.7
+          -19.4,
+          -33.9,
+          -53.7,
+          -59.1,
+          -66.8
         ]
       }
     ]
