@@ -4,7 +4,7 @@
   "league": "Conquerors of Wraeclast",
   "leagueDisplayName": "Conquerors of Wraeclast",
   "isChallengeLeague": true,
-  "updatedAt": "2027-01-01T09:15:25.894Z",
+  "updatedAt": "2027-01-01T10:14:47.646Z",
   "intervalMinutes": 30,
   "divineEx": 331.9,
   "rates": {
@@ -32,7 +32,7 @@
     "soul_core": 33.6,
     "essence": 3.52,
     "perfect_essence": 4.58,
-    "desecration": 3.29,
+    "desecration": 3.24,
     "fracture": 1175,
     "runeforge": 33.2,
     "omen_sinistral_exalt": 24.2,
@@ -136,18 +136,18 @@
         "category": "Fragments",
         "detailsId": "the-trialmasters-reliquary-key",
         "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyultimatum.webp",
-        "priceDiv": 29.46,
-        "priceEx": 9777.8,
-        "volumeDiv": 117.8,
-        "changePct": 225.6,
+        "priceDiv": 30.38,
+        "priceEx": 10110.5,
+        "volumeDiv": 187.3,
+        "changePct": 216.6,
         "sparkline": [
-          16.9,
-          32.6,
-          45.3,
-          58.7,
-          113.3,
-          220.8,
-          225.6
+          10.8,
+          26.3,
+          36.7,
+          52.5,
+          101.5,
+          207.9,
+          216.6
         ]
       },
       {
@@ -271,6 +271,26 @@
         ]
       },
       {
+        "id": "gnawed-rib",
+        "name": "Gnawed Rib",
+        "category": "Abyss",
+        "detailsId": "gnawed-rib",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/gnawedribs.webp",
+        "priceDiv": 0.034,
+        "priceEx": 11.3,
+        "volumeDiv": 6.7,
+        "changePct": 137,
+        "sparkline": [
+          -6.7,
+          -7.1,
+          65.6,
+          116.4,
+          171.1,
+          168.8,
+          137
+        ]
+      },
+      {
         "id": "architects-orb",
         "name": "Architect's Orb",
         "category": "Currency",
@@ -296,18 +316,18 @@
         "category": "Fragments",
         "detailsId": "origin-core",
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/precursorseedeggcombined.webp",
-        "priceDiv": 3.66,
-        "priceEx": 1214.8,
-        "volumeDiv": 3052,
-        "changePct": 124.2,
+        "priceDiv": 3.62,
+        "priceEx": 1204.7,
+        "volumeDiv": 3085,
+        "changePct": 126.7,
         "sparkline": [
-          12.9,
-          33.4,
-          54.6,
-          65.5,
-          103.5,
-          136,
-          124.2
+          16.2,
+          37.1,
+          58.7,
+          69.5,
+          110.6,
+          141.9,
+          126.7
         ]
       },
       {
@@ -368,26 +388,6 @@
           111,
           154.2,
           118.9
-        ]
-      },
-      {
-        "id": "gnawed-rib",
-        "name": "Gnawed Rib",
-        "category": "Abyss",
-        "detailsId": "gnawed-rib",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/gnawedribs.webp",
-        "priceDiv": 0.034,
-        "priceEx": 11.3,
-        "volumeDiv": 7.2,
-        "changePct": 118.4,
-        "sparkline": [
-          -13.2,
-          -13.6,
-          46.4,
-          96.5,
-          151,
-          148.3,
-          118.4
         ]
       },
       {
@@ -456,18 +456,18 @@
         "category": "Fragments",
         "detailsId": "origin-spark",
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/precursorseed.webp",
-        "priceDiv": 2.4,
-        "priceEx": 796.6,
-        "volumeDiv": 2549,
-        "changePct": 100.4,
+        "priceDiv": 2.36,
+        "priceEx": 785.4,
+        "volumeDiv": 2607,
+        "changePct": 98.6,
         "sparkline": [
-          9.2,
-          24.4,
-          40.5,
-          33.1,
-          34.8,
-          85.3,
-          100.4
+          10.2,
+          26.4,
+          42.1,
+          32.6,
+          37.7,
+          89.3,
+          98.6
         ]
       },
       {
@@ -758,18 +758,18 @@
         "category": "Abyss",
         "detailsId": "ancient-jawbone",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/ancientjawbone.webp",
-        "priceDiv": 8.97,
-        "priceEx": 2977.1,
-        "volumeDiv": 24771,
-        "changePct": 42.1,
+        "priceDiv": 8.79,
+        "priceEx": 2925.3,
+        "volumeDiv": 24892,
+        "changePct": 40.5,
         "sparkline": [
-          -6.8,
-          -10.9,
-          4.9,
-          12.9,
-          21.5,
-          17.1,
-          42.1
+          -6.3,
+          -9.6,
+          6.4,
+          14.8,
+          22.2,
+          19.8,
+          40.5
         ]
       },
       {
@@ -813,6 +813,26 @@
         ]
       },
       {
+        "id": "perfect-flux",
+        "name": "Perfect Flux",
+        "category": "Expedition",
+        "detailsId": "perfect-flux",
+        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
+        "priceDiv": 29.65,
+        "priceEx": 9867.5,
+        "volumeDiv": 19754,
+        "changePct": 11.9,
+        "sparkline": [
+          -0.3,
+          3.5,
+          16.4,
+          16.7,
+          23.7,
+          42.6,
+          11.9
+        ]
+      },
+      {
         "id": "omen-of-sinistral-erasure",
         "name": "Omen of Sinistral Erasure",
         "category": "Ritual",
@@ -830,26 +850,6 @@
           46.1,
           59.7,
           52
-        ]
-      },
-      {
-        "id": "perfect-flux",
-        "name": "Perfect Flux",
-        "category": "Expedition",
-        "detailsId": "perfect-flux",
-        "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/expeditiongemcurrencypowerful.webp",
-        "priceDiv": 30.66,
-        "priceEx": 10176.1,
-        "volumeDiv": 18982,
-        "changePct": 13.8,
-        "sparkline": [
-          -1.9,
-          1.5,
-          14.2,
-          15,
-          21,
-          39.9,
-          13.8
         ]
       },
       {
@@ -933,6 +933,26 @@
         ]
       },
       {
+        "id": "simulacrum",
+        "name": "Simulacrum",
+        "category": "Fragments",
+        "detailsId": "simulacrum",
+        "image": "https://assets.poe.ninja/poe2/items/atlascurrency/deliriumfragment.webp",
+        "priceDiv": 11.72,
+        "priceEx": 3900.4,
+        "volumeDiv": 12802,
+        "changePct": 17.2,
+        "sparkline": [
+          -1.5,
+          -1.4,
+          -1.5,
+          -1.1,
+          16,
+          13.5,
+          17.2
+        ]
+      },
+      {
         "id": "exalted",
         "name": "Exalted Orb",
         "category": "Currency",
@@ -953,43 +973,23 @@
         ]
       },
       {
-        "id": "simulacrum",
-        "name": "Simulacrum",
-        "category": "Fragments",
-        "detailsId": "simulacrum",
-        "image": "https://assets.poe.ninja/poe2/items/atlascurrency/deliriumfragment.webp",
-        "priceDiv": 11.7,
-        "priceEx": 3883.2,
-        "volumeDiv": 11853,
-        "changePct": 17.5,
-        "sparkline": [
-          -0.9,
-          -1.5,
-          -0.7,
-          -1.4,
-          16.4,
-          13.4,
-          17.5
-        ]
-      },
-      {
         "id": "head-of-the-king",
         "name": "Head of the King",
         "category": "Fragments",
         "detailsId": "head-of-the-king",
         "image": "https://assets.poe.ninja/poe2/items/mapfragment/kingofthemisthead.webp",
-        "priceDiv": 3.87,
-        "priceEx": 1284.5,
-        "volumeDiv": 10715,
-        "changePct": 58,
+        "priceDiv": 3.85,
+        "priceEx": 1281.3,
+        "volumeDiv": 11001,
+        "changePct": 59.8,
         "sparkline": [
-          -9.2,
-          7.1,
-          23.1,
-          40.6,
-          36.4,
-          61.8,
-          58
+          -7.6,
+          9.3,
+          25.2,
+          43.4,
+          38.8,
+          65.7,
+          59.8
         ]
       },
       {
@@ -998,18 +998,18 @@
         "category": "Fragments",
         "detailsId": "ancient-crisis-fragment",
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/pinnaclekey1.webp",
-        "priceDiv": 4.26,
-        "priceEx": 1413.9,
-        "volumeDiv": 10428,
-        "changePct": 60.2,
+        "priceDiv": 4.23,
+        "priceEx": 1407.7,
+        "volumeDiv": 10761,
+        "changePct": 62,
         "sparkline": [
-          3.4,
-          6.8,
-          27.3,
-          30.9,
-          49.1,
-          69.4,
-          60.2
+          5.2,
+          9,
+          29.6,
+          34.3,
+          52.1,
+          73,
+          62
         ]
       },
       {
@@ -1018,18 +1018,18 @@
         "category": "Fragments",
         "detailsId": "ravens-reflection",
         "image": "https://assets.poe.ninja/poe2/items/mapfragment/tangamazukey.webp",
-        "priceDiv": 3.87,
-        "priceEx": 1284.5,
-        "volumeDiv": 9683,
-        "changePct": 9.3,
+        "priceDiv": 3.86,
+        "priceEx": 1284.6,
+        "volumeDiv": 9946,
+        "changePct": 9.8,
         "sparkline": [
-          -4.1,
-          5,
-          5,
-          8,
-          6.9,
-          8.7,
-          9.3
+          -3.2,
+          6,
+          6.3,
+          8.9,
+          7.8,
+          9.5,
+          9.8
         ]
       },
       {
@@ -1080,17 +1080,17 @@
         "category": "Abyss",
         "detailsId": "preserved-collarbone",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedcalvicle.webp",
-        "priceDiv": 0.074,
-        "priceEx": 24.7,
-        "volumeDiv": 449.8,
+        "priceDiv": 0.073,
+        "priceEx": 24.3,
+        "volumeDiv": 450.6,
         "changePct": -74,
         "sparkline": [
-          -26.5,
-          -38.9,
-          -51.2,
-          -65.9,
-          -77.7,
-          -71.1,
+          -26.7,
+          -38.4,
+          -51.4,
+          -66.2,
+          -77.5,
+          -70.8,
           -74
         ]
       },
@@ -1221,17 +1221,17 @@
         "detailsId": "preserved-rib",
         "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/preservedribs.webp",
         "priceDiv": 0.01,
-        "priceEx": 3.3,
-        "volumeDiv": 61.2,
-        "changePct": -59.8,
+        "priceEx": 3.2,
+        "volumeDiv": 61.9,
+        "changePct": -58.7,
         "sparkline": [
-          -13.4,
-          -22,
-          -23.9,
-          -36.9,
-          -48.5,
-          -50.6,
-          -59.8
+          -10.1,
+          -18.9,
+          -21.3,
+          -35.6,
+          -46.5,
+          -49.8,
+          -58.7
         ]
       },
       {
@@ -1241,37 +1241,17 @@
         "detailsId": "seviras-first-signet",
         "image": "https://assets.poe.ninja/poe2/items/pinnaclekeystackable/sevirasfirstsignet.webp",
         "priceDiv": 1.21,
-        "priceEx": 401.6,
-        "volumeDiv": 1391,
-        "changePct": -56.4,
+        "priceEx": 402.7,
+        "volumeDiv": 1403,
+        "changePct": -56,
         "sparkline": [
-          -3.9,
-          -9.7,
-          -26.7,
-          -41.9,
-          -72.3,
-          -66.7,
-          -56.4
-        ]
-      },
-      {
-        "id": "an-audience-with-the-king",
-        "name": "An Audience with the King",
-        "category": "Fragments",
-        "detailsId": "an-audience-with-the-king",
-        "image": "https://assets.poe.ninja/poe2/items/mapfragment/voodookingeffigy.webp",
-        "priceDiv": 0.429,
-        "priceEx": 142.4,
-        "volumeDiv": 1459,
-        "changePct": -55.4,
-        "sparkline": [
-          -18.1,
-          -25.3,
-          -42.5,
-          -59.9,
-          -65.5,
-          -55.5,
-          -55.4
+          -3.8,
+          -10.5,
+          -26.8,
+          -43.2,
+          -72.7,
+          -65.7,
+          -56
         ]
       },
       {
@@ -1292,6 +1272,26 @@
           -41.4,
           -55.7,
           -55
+        ]
+      },
+      {
+        "id": "an-audience-with-the-king",
+        "name": "An Audience with the King",
+        "category": "Fragments",
+        "detailsId": "an-audience-with-the-king",
+        "image": "https://assets.poe.ninja/poe2/items/mapfragment/voodookingeffigy.webp",
+        "priceDiv": 0.452,
+        "priceEx": 150.4,
+        "volumeDiv": 1659,
+        "changePct": -53.1,
+        "sparkline": [
+          -19.5,
+          -26.2,
+          -43.8,
+          -60.4,
+          -65.6,
+          -55.5,
+          -53.1
         ]
       },
       {
